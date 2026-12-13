@@ -3,12 +3,15 @@
 <head>
 <meta charset="UTF-8">
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>OTP Messenger — Support / Поддержка</title>
+<title>OTP Messenger — Support</title>
+<link rel="icon" type="image/png" href="icon.png">
+
 <style>
 *{box-sizing:border-box}
+
 :root{
 --bg:#f2f2f7;
---card:#fff;
+--card:#ffffff;
 --text:#1c1c1e;
 --secondary:#636366;
 --blue:#0066cc;
@@ -16,64 +19,91 @@
 --red:#c62828;
 --green:#147d45;
 }
+
 body{
 margin:0;
 background:var(--bg);
 color:var(--text);
 font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
 font-size:17px;
-line-height:1.6;
+line-height:1.55;
 }
-.container{max-width:780px;margin:auto;padding:20px 16px 60px}
-header{text-align:center;padding:20px 0}
-.logo{
-display:flex;
-align-items:center;
-justify-content:center;
-width:86px;
-height:86px;
+
+.container{
+max-width:760px;
 margin:auto;
-background:linear-gradient(145deg,#050c21,#084eae);
-color:#fff;
-font-size:27px;
-font-weight:700;
-letter-spacing:2px;
-border-radius:22px;
-overflow:hidden;
+padding:20px 16px 50px;
 }
-.logo img{display:block;width:100%;height:100%;object-fit:cover;border-radius:22px}
-.logo .fallback{
+
+header{
+text-align:center;
+padding:20px 0 5px;
+}
+
+.logo{
+width:90px;
+height:90px;
+margin:auto;
+}
+
+.logo img{
+display:block;
+width:90px;
+height:90px;
+border-radius:22px;
+object-fit:cover;
+box-shadow:0 4px 12px rgba(0,0,0,.15);
+}
+
+.fallback{
 display:none;
+width:90px;
+height:90px;
 align-items:center;
 justify-content:center;
-width:100%;
-height:100%;
+background:linear-gradient(145deg,#050c21,#084eae);
+color:white;
+font-size:28px;
+font-weight:700;
+border-radius:22px;
 }
-h1{font-size:32px;line-height:1.2;margin:18px 0 8px}
-h2{font-size:23px;line-height:1.3;margin:0 0 14px}
-h3{font-size:18px;margin:22px 0 6px}
+
+h1{
+font-size:32px;
+margin:15px 0 5px;
+letter-spacing:-.7px;
+}
+
+h2{
+font-size:22px;
+line-height:1.3;
+margin:0 0 14px;
+letter-spacing:-.4px;
+}
+
 p{margin:8px 0 14px}
-a{color:var(--blue);text-decoration:none}
-a:hover{text-decoration:underline}
+p:last-child{margin-bottom:0}
+
 .card{
 background:var(--card);
 border-radius:20px;
 padding:24px;
 margin:16px 0;
 }
-.subtitle{color:var(--secondary);font-size:15px}
+
 .lang{
 display:flex;
 justify-content:center;
 gap:4px;
-margin:12px auto;
+margin:15px auto;
 background:var(--line);
 padding:4px;
 border-radius:12px;
 width:fit-content;
 }
+
 .lang button{
-padding:7px 22px;
+padding:7px 24px;
 border:none;
 background:transparent;
 color:var(--text);
@@ -81,50 +111,117 @@ font-size:15px;
 border-radius:9px;
 cursor:pointer;
 }
+
 .lang button.active{
 background:var(--card);
 box-shadow:0 1px 4px #0002;
 }
+
+.step{
+display:flex;
+align-items:flex-start;
+gap:14px;
+padding:15px 0;
+border-bottom:1px solid var(--line);
+}
+
+.step:last-of-type{border:none}
+
+.number{
+display:flex;
+align-items:center;
+justify-content:center;
+background:#007aff;
+color:white;
+font-weight:600;
+font-size:15px;
+width:30px;
+height:30px;
+border-radius:50%;
+flex-shrink:0;
+}
+
+.step strong{
+display:block;
+margin-bottom:4px;
+}
+
+.row{
+padding:12px 0;
+border-bottom:1px solid var(--line);
+}
+
+.row:last-child{border:none}
+
+.row strong{
+display:block;
+margin-bottom:3px;
+}
+
+.time{
+background:rgba(0,122,255,.09);
+border-radius:15px;
+padding:18px;
+margin-top:16px;
+text-align:center;
+}
+
+.time strong{
+display:block;
+font-size:26px;
+color:var(--blue);
+margin-bottom:4px;
+}
+
 .warning{border-left:4px solid var(--red)}
-.warning h2,.danger{color:var(--red)}
+.warning h2{color:var(--red)}
+
 .safe{border-left:4px solid var(--green)}
 .safe h2{color:var(--green)}
-ul,ol{padding-left:23px}
-li{margin:9px 0}
-nav a{
-display:block;
-padding:11px 0;
-border-bottom:1px solid var(--line);
+
+.secondary{
+color:var(--secondary);
+font-size:14px;
 }
-nav a:last-child{border:none}
-.setting{
-padding:14px 0;
-border-bottom:1px solid var(--line);
+
+.center{text-align:center}
+
+a{
+color:var(--blue);
+text-decoration:none;
 }
-.setting:last-child{border:none}
-.setting strong{display:block;margin-bottom:5px}
+
+a:hover{text-decoration:underline}
+
 .contact{
 display:inline-block;
-background:#0768ce;
+background:#007aff;
 color:white;
-padding:12px 20px;
+padding:12px 24px;
 border-radius:13px;
 font-weight:600;
-overflow-wrap:anywhere;
+margin:10px 0;
 }
-.center{text-align:center}
-footer{text-align:center;font-size:14px;color:var(--secondary)}
+
+footer{
+text-align:center;
+font-size:14px;
+color:var(--secondary);
+padding:15px;
+}
+
 [hidden]{display:none!important}
-html{scroll-behavior:smooth;scroll-padding-top:15px}
+
 @media(max-width:500px){
 .card{padding:18px}
 body{font-size:16px}
 h1{font-size:28px}
 h2{font-size:21px}
 }
+
 @media(prefers-color-scheme:dark){
 :root{
---bg:#000;
+--bg:#000000;
 --card:#1c1c1e;
 --text:#f2f2f7;
 --secondary:#aeaeb2;
@@ -136,1034 +233,537 @@ h2{font-size:21px}
 }
 </style>
 </head>
+
 <body>
 <div class="container">
 
 <header>
+
 <div class="logo">
-<img src="icon.png" alt="OTP Messenger" onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
+<img src="./icon.png" alt="OTP Messenger"
+onerror="this.style.display='none';this.nextElementSibling.style.display='flex';">
 <span class="fallback">OTP</span>
 </div>
+
 <h1>OTP Messenger</h1>
+
 <div class="lang">
 <button id="btn-ru" onclick="setLang('ru')">RU</button>
 <button id="btn-en" onclick="setLang('en')">EN</button>
 </div>
+
 </header>
+
+<!-- РУССКИЙ -->
 
 <main id="ru" lang="ru">
 
-<div class="center">
-<h2>Поддержка и руководство пользователя</h2>
-<p class="subtitle">Версия 0.10.3</p>
-</div>
+<section class="card">
+
+<h2>Приватная переписка</h2>
+
+<p>OTP Messenger — мессенджер без регистрации, номера телефона и привязки к электронной почте.</p>
+
+<p>В основе приложения лежит принцип одноразового блокнота (One-Time Pad, шифр Вернама) — одного из наиболее надёжных методов шифрования, известных на сегодняшний день.</p>
+
+<p>Секретные блокноты создаются непосредственно на устройствах пользователей и передаются при личной встрече без использования интернета.</p>
+
+<p><strong>Каждое сообщение шифруется уникальным участком блокнота, который используется только один раз.</strong></p>
+
+<p>Сервер доставки не получает секретные блокноты и не располагает ключами для расшифровки переписки.</p>
+
+</section>
 
 <section class="card">
-<h2>Что такое OTP Messenger?</h2>
-<p>OTP Messenger — мессенджер для приватной переписки, в котором собеседники лично обмениваются секретными одноразовыми блокнотами.</p>
-<p>Для использования приложения не требуется регистрация, номер телефона, электронная почта или доступ к адресной книге.</p>
-<p>Главная особенность приложения заключается в том, что секретные блокноты создаются непосредственно на устройствах пользователей и передаются между ними при личной встрече.</p>
-<p>Сервер доставки не получает эти блокноты и не располагает необходимыми данными для расшифровки сообщений.</p>
+
+<h2>Как начать пользоваться</h2>
+
+<div class="step">
+<span class="number">1</span>
+<div>
+<strong>Установите приложение</strong>
+Оба собеседника устанавливают OTP Messenger и создают собственные пин-коды.
+</div>
+</div>
+
+<div class="step">
+<span class="number">2</span>
+<div>
+<strong>Создайте контакт</strong>
+При личной встрече каждый нажимает «+», вводит имя собеседника, выбирает размер блокнота и нажимает «Создать».
+</div>
+</div>
+
+<div class="step">
+<span class="number">3</span>
+<div>
+<strong>Откройте обмен блокнотами</strong>
+На обоих устройствах откройте созданный контакт и выберите в меню чата «Обмен блокнотами».
+</div>
+</div>
+
+<div class="step">
+<span class="number">4</span>
+<div>
+<strong>Передайте блокнот</strong>
+На первом устройстве нажмите «Показать QR-поток». На втором — «Сканировать QR-поток собеседника». Наведите камеру на экран первого устройства и дождитесь завершения передачи.
+</div>
+</div>
+
+<div class="step">
+<span class="number">5</span>
+<div>
+<strong>Сверьте контрольные коды</strong>
+Сравните все 12 цифр на обоих устройствах. При полном совпадении подтвердите обмен.
+</div>
+</div>
+
+<div class="step">
+<span class="number">6</span>
+<div>
+<strong>Поменяйтесь ролями</strong>
+Повторите передачу в обратном направлении. Для двусторонней переписки необходимы два независимых блокнота.
+</div>
+</div>
+
+<div class="step">
+<span class="number">7</span>
+<div>
+<strong>Начните переписку</strong>
+Теперь вы можете обмениваться сообщениями на любом расстоянии до исчерпания блокнотов.
+</div>
+</div>
+
+<div class="time">
+<strong>3–6 минут</strong>
+Примерное время передачи блокнота объёмом 1 МБ в одну сторону.
+<p class="secondary">Полный двусторонний обмен занимает около 6–12 минут. Время зависит от устройств и условий сканирования.</p>
+</div>
+
 </section>
 
-<nav class="card">
-<h2>Содержание</h2>
-<a href="#start">Как начать пользоваться</a>
-<a href="#exchange">Обмен блокнотами</a>
-<a href="#messages">Отправка сообщений</a>
-<a href="#offline">Переписка без сервера</a>
-<a href="#refill">Пополнение блокнотов</a>
-<a href="#settings">Настройки приложения</a>
-<a href="#security">Как обеспечивается безопасность</a>
-<a href="#limits">Ограничения защиты</a>
-<a href="#faq">Частые вопросы</a>
-<a href="#contact">Обратная связь</a>
-</nav>
+<section class="card">
 
-<section class="card" id="start">
-<h2>1. Как начать пользоваться</h2>
+<h2>Размер блокнота</h2>
 
-<h3>Шаг 1. Установите приложение</h3>
-<p>Оба собеседника должны установить OTP Messenger на свои устройства.</p>
+<div class="row">
+<strong>256 КБ</strong>
+Около 910 коротких сообщений.
+</div>
 
-<h3>Шаг 2. Создайте пин-код</h3>
-<p>При первом запуске придумайте пин-код длиной от 6 до 12 цифр и подтвердите его.</p>
-<p>Каждый пользователь создаёт собственный пин-код. Сообщать его собеседнику не нужно.</p>
+<div class="row">
+<strong>1 МБ</strong>
+Около 3 640 коротких сообщений.
+</div>
 
-<h3>Шаг 3. Настройте паник-код</h3>
-<p>При желании создайте дополнительный код экстренного удаления данных. Этот шаг можно пропустить и вернуться к нему позднее в настройках.</p>
+<div class="row">
+<strong>4 МБ</strong>
+Около 14 560 коротких сообщений.
+</div>
 
-<h3>Шаг 4. Встретьтесь с собеседником</h3>
-<p>Первоначальный обмен секретными блокнотами выполняется лично. Выберите место, где посторонние люди и камеры не смогут увидеть экраны устройств.</p>
+<p class="secondary">Количество сообщений указано для одного направления и зависит от длины текста.</p>
 
-<h3>Шаг 5. Создайте контакт</h3>
-<ol>
-<li>Нажмите кнопку «+» на главном экране.</li>
-<li>Введите имя собеседника.</li>
-<li>При желании добавьте фотографию.</li>
-<li>Выберите размер исходящего блокнота.</li>
-<li>Нажмите «Создать».</li>
-</ol>
-<p>Собеседник выполняет те же действия на своём устройстве.</p>
-<p>Имя и фотография контакта сохраняются локально и не передаются другому пользователю.</p>
+<p>Оставшийся объём отображается в чате. Для пополнения блокнота потребуется новая личная встреча.</p>
 
-<h3>Какой размер блокнота выбрать?</h3>
-<ul>
-<li><strong>256 КиБ</strong> — около 910 коротких сообщений.</li>
-<li><strong>1 МиБ</strong> — около 3 640 коротких сообщений.</li>
-<li><strong>4 МиБ</strong> — около 14 560 коротких сообщений.</li>
-</ul>
-<p>Количество сообщений приблизительное и зависит от длины текста. Указанный объём относится к одному направлению переписки.</p>
-<p>Для первого знакомства с приложением рекомендуем выбрать 256 КиБ.</p>
-</section>
-
-<section class="card" id="exchange">
-<h2>2. Обмен секретными блокнотами</h2>
-
-<p>Для двусторонней переписки необходимо передать два независимых блокнота. Каждый пользователь создаёт собственный блокнот для исходящих сообщений.</p>
-
-<h3>Первое устройство</h3>
-<ol>
-<li>Откройте созданный контакт.</li>
-<li>Откройте меню чата.</li>
-<li>Выберите «Обмен блокнотами».</li>
-<li>Нажмите «Показать QR-поток».</li>
-</ol>
-
-<h3>Второе устройство</h3>
-<ol>
-<li>Откройте соответствующий контакт.</li>
-<li>Выберите «Обмен блокнотами».</li>
-<li>Нажмите «Сканировать QR-поток собеседника».</li>
-<li>Разрешите использование камеры.</li>
-<li>Наведите камеру на экран первого устройства.</li>
-<li>Дождитесь завершения передачи.</li>
-</ol>
-
-<p>QR-коды сменяются автоматически. Пропущенные кадры можно получить при следующем повторении потока.</p>
-<p>Держите устройства неподвижно, избегайте бликов и следите, чтобы QR-код полностью помещался в поле зрения камеры.</p>
-
-<h3>Подтверждение обмена</h3>
-<p>После завершения передачи сравните все 12 цифр контрольного кода на обоих устройствах.</p>
-<ul>
-<li>На принимающем устройстве нажмите «Коды совпадают — сохранить».</li>
-<li>На передающем устройстве нажмите «Код совпал у собеседника».</li>
-</ul>
-<p>Если хотя бы одна цифра отличается, отмените обмен и повторите процедуру.</p>
-
-<h3>Обратное направление</h3>
-<p>Поменяйтесь ролями. Теперь второй пользователь показывает собственный QR-поток, а первый его сканирует.</p>
-<p>Снова сравните контрольные коды.</p>
-<p>После успешного обмена у каждого пользователя будет входящий и исходящий блокнот.</p>
-<p><strong>Теперь можно начинать переписку на расстоянии.</strong></p>
 </section>
 
 <section class="card warning">
-<h2>Важно! Секретный QR-поток</h2>
-<p>QR-поток обмена блокнотами содержит секретные данные, необходимые для чтения будущих сообщений.</p>
-<ul>
-<li>Не фотографируйте его.</li>
-<li>Не записывайте видео экрана.</li>
-<li>Не отправляйте его через интернет.</li>
-<li>Не показывайте посторонним.</li>
-<li>Не проводите обмен перед камерами наблюдения.</li>
-</ul>
-<p>Совпадение контрольных цифр не позволяет обнаружить скрытую видеозапись процесса обмена.</p>
+
+<h2>Безопасность обмена</h2>
+
+<p>Обменивайтесь блокнотами вне поля зрения посторонних людей и камер наблюдения.</p>
+
+<p><strong>Не фотографируйте, не записывайте и не пересылайте секретный QR-поток.</strong></p>
+
+<p>При несовпадении контрольных кодов отмените обмен.</p>
+
 </section>
 
-<section class="card" id="messages">
-<h2>3. Отправка сообщений</h2>
-<ol>
-<li>Откройте нужный контакт.</li>
-<li>Введите текст сообщения.</li>
-<li>Нажмите кнопку отправки.</li>
-</ol>
-<p>Приложение автоматически зашифрует текст на вашем устройстве и при включённом сервере попытается доставить сообщение собеседнику.</p>
+<section class="card safe">
 
-<h3>Обозначения состояния</h3>
-<ul>
-<li><strong>Часы</strong> — сообщение находится в очереди.</li>
-<li><strong>Галочка</strong> — сообщение отправлено. Это не подтверждение прочтения.</li>
-<li><strong>Восклицательный знак</strong> — сообщение не доставлено из-за несовместимого старого формата.</li>
-</ul>
+<h2>Переписка без сервера</h2>
 
-<h3>Расход блокнота</h3>
-<p>При вводе текста приложение показывает размер сообщения, расход блокнота и оставшийся объём.</p>
-<p>Разные символы, буквы и эмодзи могут занимать разное количество байтов.</p>
-<p>Каждое новое сообщение расходует отдельный участок блокнота.</p>
+<p>Если сервер доставки недоступен или отключён, вы можете передать зашифрованное сообщение через любой открытый канал связи, включая SMS, электронную почту и другие мессенджеры.</p>
 
-<h3>Меню контакта</h3>
-<div class="setting">
-<strong>Обмен блокнотами</strong>
-Создание, передача и получение секретных блокнотов.
+<div class="row">
+<strong>Отправка</strong>
+Нажмите и удерживайте сообщение. Выберите «Отправить ссылкой (запасной канал)» и передайте полученную ссылку или QR-код собеседнику.
 </div>
-<div class="setting">
-<strong>Фото контакта</strong>
-Выбор фотографии, которая отображается только на вашем устройстве.
+
+<div class="row">
+<strong>Получение</strong>
+Откройте полученную ссылку или нажмите значок сканирования на главном экране и отсканируйте QR-код. Также можно выбрать изображение из медиатеки.
 </div>
-<div class="setting">
-<strong>Убрать фото</strong>
-Удаление фотографии из карточки контакта.
-</div>
-<div class="setting">
-<strong>Очистить переписку</strong>
-Удаление локальной истории сообщений с сохранением блокнотов.
-</div>
-<div class="setting">
-<strong>Удалить контакт и блокноты</strong>
-Удаление контакта, истории и обоих блокнотов. Для возобновления переписки потребуется новый личный обмен.
-</div>
+
+<p>Для расшифровки необходим соответствующий секретный блокнот.</p>
+
+<p><strong>Открыто передавать можно только зашифрованные сообщения. Секретные блокноты передаются исключительно лично.</strong></p>
+
 </section>
 
-<section class="card safe" id="offline">
-<h2>4. Переписка без сервера</h2>
+<section class="card">
 
-<p><strong>Даже если сервер доставки недоступен, вы можете продолжать обмениваться зашифрованными сообщениями.</strong></p>
+<h2>Настройки приложения</h2>
 
-<p>Уже зашифрованное сообщение можно передать любым доступным открытым способом.</p>
+<p>Нажмите значок шестерёнки на главном экране.</p>
 
-<ul>
-<li>SMS.</li>
-<li>Электронной почтой.</li>
-<li>Через другой мессенджер.</li>
-<li>Через социальную сеть.</li>
-<li>Через публичную интернет-страницу.</li>
-<li>Посредством QR-кода с экрана устройства.</li>
-<li>В виде изображения QR-кода.</li>
-</ul>
-
-<h3>Как отправить сообщение</h3>
-<ol>
-<li>Нажмите и удерживайте своё сообщение.</li>
-<li>Выберите «Отправить ссылкой (запасной канал)» или «Показать ссылку и QR-код ещё раз».</li>
-<li>Нажмите «Копировать», «Отправить…» или «Поделиться QR-кодом».</li>
-<li>Передайте полученную ссылку или изображение собеседнику.</li>
-</ol>
-
-<h3>Как получить сообщение</h3>
-<ol>
-<li>Нажмите полученную ссылку на устройстве с установленным OTP Messenger.</li>
-<li>Если ссылка не открывается автоматически, скопируйте её полностью.</li>
-<li>Откройте OTP Messenger.</li>
-<li>Нажмите значок «Сканировать ссылку» на экране контактов.</li>
-<li>Вставьте ссылку, отсканируйте QR-код или выберите «Из фото».</li>
-</ol>
-
-<p>Для расшифровки необходим соответствующий секретный блокнот, ранее полученный при личной встрече.</p>
-
-<p>Если сообщение слишком большое для размещения в QR-коде, передайте его в виде полной текстовой ссылки.</p>
-
-<h3>Пример</h3>
-<p>Представьте, что сервер доставки временно перестал работать, но у вас осталась возможность отправлять обычные SMS.</p>
-<p>Вы создаёте сообщение в OTP Messenger, копируете зашифрованную ссылку и отправляете её по SMS.</p>
-<p>Собеседник открывает ссылку в OTP Messenger и читает сообщение на своём устройстве.</p>
-<p>Оператор связи получает зашифрованную ссылку. Для чтения исходного текста ему потребовался бы соответствующий секретный блокнот.</p>
-
-<p>Повторная передача уже созданной ссылки не требует расходования нового участка блокнота.</p>
-</section>
-
-<section class="card warning">
-<h2>Не перепутайте два вида QR-кодов</h2>
-
-<h3 class="danger">Секретный QR-поток блокнота</h3>
-<p>Передаётся исключительно при личной встрече. Содержит секретные данные.</p>
-
-<h3 style="color:var(--green)">QR-код зашифрованного сообщения</h3>
-<p>Может передаваться через открытые каналы после завершения личного обмена блокнотами.</p>
-
-<p>Публикация зашифрованного сообщения всё равно может раскрыть время отправки, личность отправителя и круг общения.</p>
-<p>Не отправляйте снимки экрана самого чата, поскольку они могут содержать открытый текст.</p>
-</section>
-
-<section class="card" id="refill">
-<h2>5. Пополнение блокнотов</h2>
-<p>Одноразовый блокнот имеет ограниченный объём. После его исчерпания необходимо создать новый.</p>
-<ol>
-<li>Убедитесь, что все ожидающие сообщения доставлены и открыты.</li>
-<li>Встретьтесь с собеседником.</li>
-<li>Откройте раздел «Обмен блокнотами».</li>
-<li>Выберите «Создать новый исходящий блокнот».</li>
-<li>На втором устройстве выберите «Принять новый блокнот собеседника».</li>
-<li>Выполните сканирование и сверку контрольных цифр.</li>
-</ol>
-<p>Используемый блокнот нельзя передавать повторно.</p>
-<p class="danger"><strong>После замены блокнота ранее не открытые сообщения, созданные с его помощью, могут стать недоступными.</strong></p>
-</section>
-
-<section class="card" id="settings">
-<h2>6. Настройки приложения</h2>
-<p>Для открытия настроек нажмите значок шестерёнки на главном экране.</p>
-
-<h3>Язык</h3>
-<div class="setting">
+<div class="row">
 <strong>Язык приложения</strong>
-Позволяет выбрать язык интерфейса.
-</div>
-<div class="setting">
-<strong>Как в системе</strong>
-Приложение использует языковые настройки устройства.
+Выбор языка интерфейса.
 </div>
 
-<h3>Оформление</h3>
-<div class="setting">
-<strong>Обои чата</strong>
-Настройка фона переписки.
-</div>
-<div class="setting">
-<strong>Обои контактов</strong>
-Настройка фона списка контактов.
-</div>
-<div class="setting">
-<strong>Своё изображение</strong>
-Выбор фотографии или другого изображения из медиатеки устройства.
-</div>
-<div class="setting">
-<strong>Вернуть своё изображение</strong>
-Возвращает ранее сохранённое пользовательское изображение, если оно доступно.
-</div>
-<div class="setting">
-<strong>Прозрачность</strong>
-Регулирует отображение фонового изображения.
-</div>
-<div class="setting">
-<strong>Применить</strong>
-Сохраняет выбранное оформление.
-</div>
-<div class="setting">
-<strong>Удалить обои</strong>
-Удаляет пользовательский фон соответствующего экрана.
+<div class="row">
+<strong>Обои чата и контактов</strong>
+Настройка фона, изображений и прозрачности.
 </div>
 
-<h3>Уведомления</h3>
-<div class="setting">
-<strong>Уведомления о новых сообщениях</strong>
-Включает или отключает уведомления о поступлении сообщений.
-</div>
-<div class="setting">
-<strong>Открыть настройки iOS</strong>
-Позволяет изменить системное разрешение на уведомления.
-</div>
-<p>В уведомлении отображается только информация о новом сообщении без имени отправителя и текста переписки.</p>
-<p>Если сервер не поддерживает уведомления, открывайте приложение для проверки новых сообщений.</p>
-
-<h3>Пин-код и паник-код</h3>
-<div class="setting">
-<strong>Вход по пин-коду</strong>
-Показывает состояние защиты приложения.
-</div>
-<div class="setting">
-<strong>Сменить пин-код</strong>
-Позволяет установить новый пин-код после подтверждения текущего.
-</div>
-<div class="setting">
-<strong>Задать паник-код</strong>
-Создаёт дополнительный код для экстренного уничтожения локальных данных.
-</div>
-<div class="setting">
-<strong>Сменить паник-код</strong>
-Позволяет заменить ранее установленный паник-код.
-</div>
-<div class="setting">
-<strong>Удалить паник-код</strong>
-Отключает функцию экстренного удаления посредством паник-кода.
+<div class="row">
+<strong>Уведомления</strong>
+Оповещения о новых сообщениях без имени отправителя и текста переписки.
 </div>
 
-<h3 class="danger">Как работает паник-код</h3>
-<p>Паник-код должен отличаться от основного пин-кода и иметь такую же длину.</p>
-<p>При вводе паник-кода вместо обычного пин-кода приложение уничтожает локальные блокноты, контакты и историю переписки.</p>
-<p>После этого открывается пустое приложение, а введённый паник-код становится новым пин-кодом.</p>
-<p class="danger"><strong>Десять последовательных неправильных попыток ввода пин-кода также приводят к удалению локальных данных.</strong></p>
-<p>Не проверяйте работу паник-кода на устройстве с важной перепиской.</p>
-
-<h3>Сервер доставки</h3>
-<div class="setting">
-<strong>Сервер</strong>
-Показывает используемый сервер доставки.
-</div>
-<div class="setting">
-<strong>Проверка сервера</strong>
-Отображает способ проверки подлинности сервера при подключении.
-</div>
-<div class="setting">
-<strong>Проверить связь</strong>
-Проверяет доступность сервера. Не подтверждает присутствие собеседника в сети.
-</div>
-<div class="setting">
-<strong>Отключить сервер</strong>
-Переводит приложение в режим передачи сообщений ссылками и QR-кодами.
-</div>
-<div class="setting">
-<strong>Включить встроенный сервер</strong>
-Возобновляет автоматическую доставку через встроенный сервер OTP.
-</div>
-<div class="setting">
-<strong>Свой сервер</strong>
-Позволяет указать собственный совместимый сервер доставки.
-</div>
-<div class="setting">
-<strong>Сохранить</strong>
-Применяет введённую конфигурацию сервера.
-</div>
-<div class="setting">
-<strong>Вернуть встроенный сервер</strong>
-Возвращает стандартный сервер доставки OTP.
-</div>
-<p>Для автоматической доставки оба собеседника должны использовать один и тот же сервер.</p>
-<p>Получайте параметры собственного сервера только у доверенного администратора.</p>
-
-<h3>Информация о безопасности</h3>
-<div class="setting">
-<strong>Как это работает</strong>
-Описание принципов шифрования сообщений.
-</div>
-<div class="setting">
-<strong>Класс блокнота OTP-B</strong>
-Информация о способе создания случайных данных для блокнота.
-</div>
-<div class="setting">
-<strong>Чего приложение не защищает</strong>
-Описание ограничений безопасности.
+<div class="row">
+<strong>Пин-код</strong>
+Защита доступа к приложению и зашифрованному хранилищу.
 </div>
 
-<h3>Проверка</h3>
-<div class="setting">
-<strong>Создать тестовый контакт (петля на себя)</strong>
-Позволяет проверить шифрование и получение сообщения на одном устройстве без второго пользователя.
+<div class="row">
+<strong>Паник-код</strong>
+Экстренное удаление всех локальных контактов, блокнотов и переписки при вводе вместо обычного пин-кода.
 </div>
-<p>Создайте тестовый контакт, отправьте пробное сообщение, скопируйте ссылку и откройте её на том же устройстве.</p>
-<p>Используйте тестовый контакт только для знакомства с приложением.</p>
 
-<h3 class="danger">Удаление данных</h3>
-<div class="setting">
+<div class="row">
+<strong>Сервер доставки</strong>
+Проверка соединения, отключение встроенного сервера или подключение собственного совместимого сервера.
+</div>
+
+<div class="row">
+<strong>Тестовый контакт</strong>
+Проверка шифрования и получения сообщений на одном устройстве.
+</div>
+
+<div class="row">
 <strong>Стереть все блокноты и переписку</strong>
-Удаляет ключ устройства и локальное защищённое хранилище приложения после подтверждения.
-</div>
-<div class="setting">
-<strong>Стереть всё</strong>
-Окончательное подтверждение удаления. Восстановление данных невозможно.
+Безвозвратное удаление локальных защищённых данных.
 </div>
 
-<h3>Версия</h3>
-<div class="setting">
-<strong>Протокол</strong>
-Отображает используемую версию протокола обмена сообщениями.
-</div>
-<div class="setting">
-<strong>Сборка</strong>
-Показывает версию приложения.
-</div>
-<div class="setting">
-<strong>Готово</strong>
-Закрывает окно настроек.
-</div>
 </section>
 
-<section class="card" id="security">
-<h2>7. Как обеспечивается безопасность</h2>
+<section class="card warning">
 
-<p>Представьте, что у вас и вашего собеседника есть два одинаковых бумажных блокнота с длинными последовательностями случайных символов.</p>
+<h2>Защита данных</h2>
 
-<p>Для каждого нового сообщения вы используете отдельную часть своего блокнота. Собеседник использует соответствующую часть своей копии для восстановления текста.</p>
+<p>Восстановление забытого пин-кода и утраченных блокнотов невозможно.</p>
 
-<p>После использования этой части вы больше к ней не возвращаетесь.</p>
+<p><strong>Ввод паник-кода или десять последовательных неправильных попыток ввода пин-кода приводят к автоматическому уничтожению локальных защищённых данных.</strong></p>
 
-<p>OTP Messenger реализует этот принцип в цифровом виде.</p>
-
-<h3>Основные принципы</h3>
-<ul>
-<li>Создание секретных данных непосредственно на устройстве пользователя.</li>
-<li>Личная передача блокнотов между устройствами.</li>
-<li>Отдельные блокноты для каждого направления переписки.</li>
-<li>Отдельный участок блокнота для каждого нового сообщения.</li>
-<li>Проверка подлинности и целостности сообщения перед показом текста.</li>
-<li>Отклонение изменённых и повторно полученных сообщений.</li>
-<li>Выведение использованных участков блокнота из обращения.</li>
-<li>Зашифрованное локальное хранение переписки.</li>
-</ul>
-
-<h3>Что произойдёт при компрометации сервера?</h3>
-<p>Сервер доставки получает зашифрованные сообщения и технические данные, необходимые для их доставки.</p>
-<p>Секретные блокноты через него не передаются. Получение доступа только к серверу не предоставляет соответствующих блокнотов для чтения переписки.</p>
-<p>При этом сервер может задерживать сообщения, препятствовать доставке и наблюдать технические сведения о соединениях.</p>
-
-<h3>Что такое OTP-B?</h3>
-<p>Приложение создаёт блокноты с помощью системного криптографического генератора случайных чисел устройства.</p>
-<p>Надёжность защиты зависит от качества этого генератора, правильности реализации приложения и безопасности устройств.</p>
-<p>Приложение не заявляет математически доказанную абсолютную секретность классического одноразового блокнота с идеально случайным ключом.</p>
 </section>
 
-<section class="card warning" id="limits">
-<h2>8. Ограничения защиты</h2>
-<p>Для безопасности переписки важно понимать ограничения приложения.</p>
-<ul>
-<li>Вредоносное программное обеспечение с полным контролем устройства может получить доступ к тексту и блокнотам.</li>
-<li>Запись секретного QR-потока может привести к компрометации переписки.</li>
-<li>Собеседник может самостоятельно скопировать или сфотографировать полученный текст.</li>
-<li>Сервер и сетевые операторы могут наблюдать IP-адреса, время и объём передачи.</li>
-<li>Защита содержания сообщений не обеспечивает полную анонимность.</li>
-<li>Физическое уничтожение каждой ранее записанной копии данных на флеш-памяти невозможно гарантировать.</li>
-</ul>
-<p>Если вы подозреваете, что секретный блокнот был скопирован, прекратите его использование и выполните новый обмен в безопасном месте.</p>
-<p>Замена блокнота не устраняет риск раскрытия ранее перехваченных сообщений.</p>
+<section class="card">
+
+<h2>Принцип шифрования</h2>
+
+<p>Одноразовый блокнот — криптографический метод с математически доказанной стойкостью при соблюдении условий его применения.</p>
+
+<p>Для классического одноразового блокнота с полностью случайным секретным ключом достаточной длины, используемым строго один раз, не существует метода криптоанализа, позволяющего определить исходный текст только по шифротексту.</p>
+
+<p>В OTP Messenger блокноты создаются с помощью встроенного криптографического генератора случайных чисел Apple через системный механизм SecRandomCopyBytes (OTP-B).</p>
+
+<p>Перед расшифровкой приложение проверяет подлинность и целостность сообщения. Изменённые и повторно полученные сообщения отклоняются.</p>
+
+<p>Практическая стойкость защиты зависит от качества генератора случайных чисел, безопасности устройств и сохранения секретности блокнотов.</p>
+
 </section>
 
-<section class="card" id="faq">
-<h2>9. Частые вопросы</h2>
+<section class="card center">
 
-<h3>Нужен ли номер телефона?</h3>
-<p>Нет. Регистрация и предоставление номера телефона не требуются.</p>
+<h2>Поддержка</h2>
 
-<h3>Можно ли пользоваться без интернета?</h3>
-<p>Да. Создание блокнотов, шифрование и передача QR-кодов между находящимися рядом устройствами возможны без подключения к интернету.</p>
+<a class="contact" href="mailto:tunnelletter@gmail.com">
+Связаться с разработчиком
+</a>
 
-<h3>Нужно ли встречаться перед каждым сообщением?</h3>
-<p>Нет. После первоначального обмена можно переписываться на расстоянии до исчерпания блокнотов.</p>
+<p class="secondary">tunnelletter@gmail.com</p>
 
-<h3>Можно ли восстановить забытый пин-код?</h3>
-<p>Нет. Разработчик не располагает данными для восстановления вашего пин-кода и защищённого хранилища.</p>
-
-<h3>Что делать при потере телефона?</h3>
-<p>Предупредите собеседников и прекратите использование связанных с потерянным устройством блокнотов. На новом устройстве выполните новый личный обмен.</p>
-
-<h3>Что делать, если сервер не отвечает?</h3>
-<p>Проверьте связь в настройках или воспользуйтесь запасным каналом передачи сообщений.</p>
-
-<h3>Почему сообщение не открывается?</h3>
-<p>Проверьте целостность ссылки, наличие соответствующего входящего блокнота и убедитесь, что сообщение не было обработано ранее.</p>
-
-<h3>Удаляется ли переписка у собеседника?</h3>
-<p>Нет. Удаление данных на вашем устройстве не удаляет копии сообщений на других устройствах.</p>
-
-<h3>Можно ли использовать собственный сервер?</h3>
-<p>Да. В настройках предусмотрено подключение совместимого сервера доставки.</p>
-</section>
-
-<section class="card center" id="contact">
-<h2>Обратная связь</h2>
-<p>Если возникла проблема, сообщите модель устройства, версию iOS, версию приложения и последовательность действий, при которой возникла ошибка.</p>
-<p class="danger">Не отправляйте пин-коды, паник-коды, секретные блокноты, QR-коды и ссылки на сообщения.</p>
-<a class="contact" href="mailto:tunnelletter@gmail.com">Написать в поддержку</a>
-<p>tunnelletter@gmail.com</p>
 </section>
 
 <footer>
-<a href="privacy-policy-11.html?lang=ru">Политика конфиденциальности</a>
+<a href="privacy-policy.html?lang=ru">
+Политика конфиденциальности
+</a>
 <p>© 2026 OTP Messenger</p>
 </footer>
 
 </main>
+
+<!-- ENGLISH -->
 
 <main id="en" lang="en" hidden>
 
-<div class="center">
-<h2>Support and User Guide</h2>
-<p class="subtitle">Version 0.10.3</p>
-</div>
+<section class="card">
+
+<h2>Private Messaging</h2>
+
+<p>OTP Messenger is a private messaging application that requires no registration, phone number or email address.</p>
+
+<p>The application is based on the One-Time Pad principle, also known as the Vernam cipher, one of the most secure encryption methods known today.</p>
+
+<p>Secret pads are generated directly on users’ devices and exchanged in person without an internet connection.</p>
+
+<p><strong>Each message is encrypted using a unique section of the pad that is used only once.</strong></p>
+
+<p>The delivery server does not receive secret pads or possess the keys required to decrypt conversations.</p>
+
+</section>
 
 <section class="card">
-<h2>What is OTP Messenger?</h2>
-<p>OTP Messenger is a private messaging application in which contacts exchange secret one-time pads in person.</p>
-<p>No registration, phone number, email address or address book access is required.</p>
-<p>Secret pads are generated directly on users’ devices and exchanged during a private in-person meeting.</p>
-<p>The delivery server does not receive these pads and does not have the secret material required to decrypt messages.</p>
+
+<h2>Getting Started</h2>
+
+<div class="step">
+<span class="number">1</span>
+<div>
+<strong>Install the application</strong>
+Both participants install OTP Messenger and create their own PINs.
+</div>
+</div>
+
+<div class="step">
+<span class="number">2</span>
+<div>
+<strong>Create a contact</strong>
+Meet in person. Each participant taps +, enters the contact’s name, selects a pad size and taps Create.
+</div>
+</div>
+
+<div class="step">
+<span class="number">3</span>
+<div>
+<strong>Open pad exchange</strong>
+Open the newly created contact on both devices and select Exchange pads from the chat menu.
+</div>
+</div>
+
+<div class="step">
+<span class="number">4</span>
+<div>
+<strong>Transfer the pad</strong>
+On the first device tap Show QR stream. On the second device tap Scan contact’s QR stream. Point the camera at the first device’s screen and wait for the transfer to finish.
+</div>
+</div>
+
+<div class="step">
+<span class="number">5</span>
+<div>
+<strong>Verify the codes</strong>
+Compare all 12 verification digits on both devices. Confirm the exchange only if all digits match.
+</div>
+</div>
+
+<div class="step">
+<span class="number">6</span>
+<div>
+<strong>Switch roles</strong>
+Repeat the transfer in the opposite direction. Two independent pads are required for two-way communication.
+</div>
+</div>
+
+<div class="step">
+<span class="number">7</span>
+<div>
+<strong>Start messaging</strong>
+You can now exchange messages remotely until your pads are exhausted.
+</div>
+</div>
+
+<div class="time">
+<strong>3–6 minutes</strong>
+Approximate transfer time for a 1 MB pad in one direction.
+<p class="secondary">A complete two-way exchange takes approximately 6–12 minutes, depending on devices and scanning conditions.</p>
+</div>
+
 </section>
 
-<nav class="card">
-<h2>Contents</h2>
-<a href="#en-start">Getting started</a>
-<a href="#en-exchange">Exchanging pads</a>
-<a href="#en-messages">Sending messages</a>
-<a href="#en-offline">Messaging without a server</a>
-<a href="#en-refill">Replacing pads</a>
-<a href="#en-settings">Application settings</a>
-<a href="#en-security">How security works</a>
-<a href="#en-limits">Security limitations</a>
-<a href="#en-faq">Frequently asked questions</a>
-<a href="#en-contact">Contact support</a>
-</nav>
+<section class="card">
 
-<section class="card" id="en-start">
-<h2>1. Getting started</h2>
+<h2>Pad Capacity</h2>
 
-<h3>Step 1. Install the application</h3>
-<p>Both participants must install OTP Messenger on their devices.</p>
+<div class="row">
+<strong>256 KB</strong>
+Approximately 910 short messages.
+</div>
 
-<h3>Step 2. Create your PIN</h3>
-<p>Choose and confirm a PIN containing 6 to 12 digits. Each participant creates their own private PIN.</p>
+<div class="row">
+<strong>1 MB</strong>
+Approximately 3,640 short messages.
+</div>
 
-<h3>Step 3. Configure a panic code</h3>
-<p>You may optionally create a separate emergency data deletion code. You can also configure it later in Settings.</p>
+<div class="row">
+<strong>4 MB</strong>
+Approximately 14,560 short messages.
+</div>
 
-<h3>Step 4. Meet your contact</h3>
-<p>Choose a private location where other people and cameras cannot see your screens.</p>
+<p class="secondary">Estimated capacity applies to one direction and depends on message length.</p>
 
-<h3>Step 5. Create a contact</h3>
-<ol>
-<li>Tap the + button on the contacts screen.</li>
-<li>Enter your contact’s name.</li>
-<li>Optionally choose a photograph.</li>
-<li>Select the outgoing pad size.</li>
-<li>Tap Create.</li>
-</ol>
-<p>Your contact should follow the same steps on their device.</p>
-<p>Contact names and photographs remain local to your device.</p>
+<p>Remaining capacity is displayed in the chat. Replacing a pad requires another in-person meeting.</p>
 
-<h3>Choosing a pad size</h3>
-<ul>
-<li><strong>256 KiB</strong> — approximately 910 short messages.</li>
-<li><strong>1 MiB</strong> — approximately 3,640 short messages.</li>
-<li><strong>4 MiB</strong> — approximately 14,560 short messages.</li>
-</ul>
-<p>Actual capacity depends on message length. These estimates apply to one direction of communication.</p>
-<p>For your first exchange, we recommend 256 KiB.</p>
-</section>
-
-<section class="card" id="en-exchange">
-<h2>2. Exchanging secret pads</h2>
-
-<p>Two independent pads are required for two-way communication. Each participant creates their own outgoing pad.</p>
-
-<h3>First device</h3>
-<ol>
-<li>Open the contact.</li>
-<li>Open the chat menu.</li>
-<li>Select Exchange pads.</li>
-<li>Tap Show QR stream.</li>
-</ol>
-
-<h3>Second device</h3>
-<ol>
-<li>Open the corresponding contact.</li>
-<li>Select Exchange pads.</li>
-<li>Tap Scan contact’s QR stream.</li>
-<li>Allow camera access.</li>
-<li>Point the camera at the first device’s screen.</li>
-<li>Wait for the transfer to finish.</li>
-</ol>
-
-<p>The QR codes change automatically. Missed frames appear again during the next cycle.</p>
-<p>Keep both devices steady, avoid glare and keep the entire QR code visible.</p>
-
-<h3>Confirm the exchange</h3>
-<p>Compare all 12 verification digits displayed on both devices.</p>
-<ul>
-<li>On the receiving device tap Codes match — save.</li>
-<li>On the sending device tap Code matched on contact’s phone.</li>
-</ul>
-<p>If any digit differs, cancel the exchange and start again.</p>
-
-<h3>Reverse direction</h3>
-<p>Switch roles. The second participant now displays their own pad while the first participant scans it.</p>
-<p>Compare and confirm the verification codes again.</p>
-<p>Each participant should now have an incoming and an outgoing pad.</p>
-<p><strong>You are ready to communicate remotely.</strong></p>
 </section>
 
 <section class="card warning">
-<h2>Important! Secret QR stream</h2>
-<p>The pad exchange QR stream contains secret information required to read future messages.</p>
-<ul>
-<li>Never photograph it.</li>
-<li>Never record it.</li>
-<li>Never transmit it over the internet.</li>
-<li>Never show it to other people.</li>
-<li>Avoid exchanging pads in front of surveillance cameras.</li>
-</ul>
-<p>Matching verification digits cannot detect a hidden recording of the exchange.</p>
+
+<h2>Secure Pad Exchange</h2>
+
+<p>Exchange pads only in a private location where other people and surveillance cameras cannot see your screens.</p>
+
+<p><strong>Never photograph, record or forward the secret QR stream.</strong></p>
+
+<p>Cancel the exchange if verification codes do not match.</p>
+
 </section>
 
-<section class="card" id="en-messages">
-<h2>3. Sending messages</h2>
-<ol>
-<li>Open the desired contact.</li>
-<li>Enter your message.</li>
-<li>Tap the send button.</li>
-</ol>
-<p>OTP encrypts the text locally and attempts delivery when a server is enabled.</p>
+<section class="card safe">
 
-<h3>Message status</h3>
-<ul>
-<li><strong>Clock</strong> — queued for delivery.</li>
-<li><strong>Check mark</strong> — sent, without confirmation that the recipient has read it.</li>
-<li><strong>Exclamation mark</strong> — delivery failed because of an incompatible old format.</li>
-</ul>
+<h2>Messaging Without a Server</h2>
 
-<h3>Pad consumption</h3>
-<p>While typing, you can see the message size, pad consumption and remaining capacity.</p>
-<p>Different characters and emoji may require different numbers of bytes.</p>
-<p>Every new message consumes a separate section of the pad.</p>
+<p>If the delivery server is unavailable or disabled, encrypted messages can be transmitted through any open communication channel, including SMS, email and other messaging applications.</p>
 
-<h3>Chat menu</h3>
-<div class="setting">
-<strong>Exchange pads</strong>
-Create, transfer or receive secret pads.
+<div class="row">
+<strong>Sending</strong>
+Press and hold your message. Select Send as link (fallback channel) and share the encrypted link or QR code with your contact.
 </div>
-<div class="setting">
-<strong>Contact photo</strong>
-Choose a photograph that is displayed only on your device.
+
+<div class="row">
+<strong>Receiving</strong>
+Open the received link or tap the scanner icon on the main screen and scan the QR code. You can also select an image from your photo library.
 </div>
-<div class="setting">
-<strong>Remove photo</strong>
-Remove the locally assigned contact photograph.
-</div>
-<div class="setting">
-<strong>Clear messages</strong>
-Delete local message history while retaining the pads.
-</div>
-<div class="setting">
-<strong>Delete contact and pads</strong>
-Remove the contact, history and both pads. A new personal exchange will be necessary.
-</div>
+
+<p>The corresponding secret pad is required to decrypt the message.</p>
+
+<p><strong>Only encrypted messages may be shared openly. Secret pads must be exchanged exclusively in person.</strong></p>
+
 </section>
 
-<section class="card safe" id="en-offline">
-<h2>4. Messaging without a server</h2>
+<section class="card">
 
-<p><strong>You can continue exchanging encrypted messages even when the delivery server is unavailable.</strong></p>
+<h2>Application Settings</h2>
 
-<p>Encrypted messages can be transmitted using any available open communication channel.</p>
+<p>Tap the gear icon on the main screen.</p>
 
-<ul>
-<li>SMS.</li>
-<li>Email.</li>
-<li>Another messaging application.</li>
-<li>Social media.</li>
-<li>A public website.</li>
-<li>A QR code displayed on a nearby device.</li>
-<li>A QR code image.</li>
-</ul>
-
-<h3>How to send a message</h3>
-<ol>
-<li>Press and hold your outgoing message.</li>
-<li>Select Send as link (fallback channel) or Show link and QR code again.</li>
-<li>Tap Copy, Send… or Share QR code.</li>
-<li>Transfer the resulting link or image to your contact.</li>
-</ol>
-
-<h3>How to receive a message</h3>
-<ol>
-<li>Tap the received link on the device running OTP Messenger.</li>
-<li>If it does not open automatically, copy the complete link.</li>
-<li>Open OTP Messenger.</li>
-<li>Tap Scan link on the contacts screen.</li>
-<li>Paste the link, scan a QR code or choose From photos.</li>
-</ol>
-
-<p>Decryption requires the corresponding secret pad previously received during an in-person exchange.</p>
-<p>If a message is too large for a QR code, transmit the complete text link.</p>
-
-<h3>Example</h3>
-<p>Imagine that the delivery server temporarily stops working, but ordinary SMS is still available.</p>
-<p>Create your message in OTP Messenger, copy its encrypted link and send it by SMS.</p>
-<p>Your contact opens the link in OTP Messenger and reads the message locally.</p>
-<p>The mobile carrier receives the encrypted link. Reading the original text would require the corresponding secret pad.</p>
-<p>Sharing the same encrypted link again does not consume another pad section.</p>
-</section>
-
-<section class="card warning">
-<h2>Do not confuse the two QR code types</h2>
-
-<h3 class="danger">Secret pad QR stream</h3>
-<p>Exchange only during a private in-person meeting. It contains secret material.</p>
-
-<h3 style="color:var(--green)">Encrypted message QR code</h3>
-<p>May be transmitted over open channels after the personal pad exchange.</p>
-
-<p>Public sharing may still reveal timing, identity and communication relationships.</p>
-<p>Never share screenshots of the chat itself, as they may contain readable message text.</p>
-</section>
-
-<section class="card" id="en-refill">
-<h2>5. Replacing pads</h2>
-<p>A one-time pad has limited capacity. Once exhausted, it must be replaced.</p>
-<ol>
-<li>Make sure pending messages have been delivered and opened.</li>
-<li>Meet your contact in person.</li>
-<li>Open Exchange pads.</li>
-<li>Select Create new outgoing pad.</li>
-<li>On the other device select Accept a new pad from contact.</li>
-<li>Scan and compare the verification digits.</li>
-</ol>
-<p>A pad already in use cannot be transferred again.</p>
-<p class="danger"><strong>Previously unopened messages may become inaccessible after their pad is replaced.</strong></p>
-</section>
-
-<section class="card" id="en-settings">
-<h2>6. Application settings</h2>
-<p>Tap the gear icon on the contacts screen to open Settings.</p>
-
-<h3>Language</h3>
-<div class="setting">
+<div class="row">
 <strong>App language</strong>
-Choose the application interface language.
-</div>
-<div class="setting">
-<strong>As in system</strong>
-Follow the device language settings.
+Select the interface language.
 </div>
 
-<h3>Appearance</h3>
-<div class="setting">
-<strong>Chat wallpaper</strong>
-Change the conversation background.
-</div>
-<div class="setting">
-<strong>Contacts wallpaper</strong>
-Change the contact list background.
-</div>
-<div class="setting">
-<strong>Custom image</strong>
-Choose an image from your photo library.
-</div>
-<div class="setting">
-<strong>Restore your image</strong>
-Restore a previously saved custom image when available.
-</div>
-<div class="setting">
-<strong>Opacity</strong>
-Adjust the visibility of the background image.
-</div>
-<div class="setting">
-<strong>Apply</strong>
-Save the selected appearance.
-</div>
-<div class="setting">
-<strong>Delete wallpaper</strong>
-Remove the custom background from the selected screen.
+<div class="row">
+<strong>Chat and contacts wallpaper</strong>
+Customize backgrounds, images and opacity.
 </div>
 
-<h3>Notifications</h3>
-<div class="setting">
-<strong>New message notifications</strong>
-Enable or disable incoming message alerts.
-</div>
-<div class="setting">
-<strong>Open iOS Settings</strong>
-Change system notification permissions.
-</div>
-<p>Notifications contain a generic new message alert without the sender’s name or message text.</p>
-<p>If your server does not support notifications, open the application to check for messages.</p>
-
-<h3>PIN and panic code</h3>
-<div class="setting">
-<strong>PIN sign-in</strong>
-Displays the current protection status.
-</div>
-<div class="setting">
-<strong>Change PIN</strong>
-Choose a new PIN after confirming your current PIN.
-</div>
-<div class="setting">
-<strong>Set panic code</strong>
-Create an emergency local data deletion code.
-</div>
-<div class="setting">
-<strong>Change panic code</strong>
-Replace an existing panic code.
-</div>
-<div class="setting">
-<strong>Remove panic code</strong>
-Disable emergency deletion through a panic code.
+<div class="row">
+<strong>Notifications</strong>
+Receive new message alerts without revealing the sender’s name or message text.
 </div>
 
-<h3 class="danger">How the panic code works</h3>
-<p>The panic code must differ from your regular PIN while having the same length.</p>
-<p>Entering it instead of your regular PIN permanently erases local pads, contacts and message history.</p>
-<p>The application opens empty and the panic code becomes the new PIN.</p>
-<p class="danger"><strong>Ten consecutive incorrect PIN attempts also erase local application data.</strong></p>
-<p>Never test the panic code on a device containing important conversations.</p>
-
-<h3>Delivery server</h3>
-<div class="setting">
-<strong>Server</strong>
-Displays the active delivery server.
-</div>
-<div class="setting">
-<strong>Server check</strong>
-Shows how the application verifies the server’s identity.
-</div>
-<div class="setting">
-<strong>Test connection</strong>
-Checks server availability. It does not confirm whether your contact is online.
-</div>
-<div class="setting">
-<strong>Disconnect server</strong>
-Switch to message delivery through encrypted links and QR codes.
-</div>
-<div class="setting">
-<strong>Turn on the built-in server</strong>
-Resume automatic delivery through the default OTP server.
-</div>
-<div class="setting">
-<strong>Own server</strong>
-Configure a compatible custom delivery server.
-</div>
-<div class="setting">
-<strong>Save</strong>
-Apply the entered server configuration.
-</div>
-<div class="setting">
-<strong>Use the built-in server again</strong>
-Return to the default OTP delivery service.
+<div class="row">
+<strong>PIN</strong>
+Protect access to the application and encrypted local vault.
 </div>
 
-<p>Both contacts must use the same server for automatic delivery.</p>
-<p>Obtain custom server configuration details only from a trusted administrator.</p>
-
-<h3>Security information</h3>
-<div class="setting">
-<strong>How it works</strong>
-Explains the message encryption process.
-</div>
-<div class="setting">
-<strong>Pad class OTP-B</strong>
-Describes how random pad material is generated.
-</div>
-<div class="setting">
-<strong>Protection limitations</strong>
-Explains the limits of application security.
+<div class="row">
+<strong>Panic code</strong>
+Immediately erase local contacts, secret pads and conversations when entered instead of the regular PIN.
 </div>
 
-<h3>Testing</h3>
-<div class="setting">
-<strong>Create test contact (loop to myself)</strong>
-Test encryption and message reception on a single device.
+<div class="row">
+<strong>Delivery server</strong>
+Test connectivity, disconnect the built-in server or configure a compatible custom server.
 </div>
-<p>Create a test contact, send a sample message, copy its link and open it on the same device.</p>
-<p>Use this contact for testing purposes only.</p>
 
-<h3 class="danger">Data deletion</h3>
-<div class="setting">
+<div class="row">
+<strong>Test contact</strong>
+Test message encryption and reception on a single device.
+</div>
+
+<div class="row">
 <strong>Erase all pads and messages</strong>
-Deletes the device key and local protected vault after confirmation.
-</div>
-<div class="setting">
-<strong>Erase everything</strong>
-Confirms irreversible data deletion.
+Permanently remove locally protected data.
 </div>
 
-<h3>Version</h3>
-<div class="setting">
-<strong>Protocol</strong>
-Displays the communication protocol version.
-</div>
-<div class="setting">
-<strong>Build</strong>
-Displays the application version.
-</div>
-<div class="setting">
-<strong>Done</strong>
-Closes Settings.
-</div>
 </section>
 
-<section class="card" id="en-security">
-<h2>7. How security works</h2>
+<section class="card warning">
 
-<p>Imagine that you and your contact have identical paper pads containing long sequences of random characters.</p>
-<p>For every message you use a separate section of your pad. Your contact uses the matching section of their copy to recover the original text.</p>
-<p>Once a section has been used, it is never used again.</p>
-<p>OTP Messenger implements this principle digitally.</p>
+<h2>Data Protection</h2>
 
-<h3>Core principles</h3>
-<ul>
-<li>Secret material generated locally on the user’s device.</li>
-<li>Personal exchange of secret pads.</li>
-<li>Separate pads for each communication direction.</li>
-<li>A separate pad section for every new message.</li>
-<li>Message authenticity and integrity verification before displaying text.</li>
-<li>Rejection of altered and repeated messages.</li>
-<li>Retirement of consumed pad sections.</li>
-<li>Encrypted local message storage.</li>
-</ul>
+<p>Forgotten PINs and lost secret pads cannot be recovered.</p>
 
-<h3>What happens if the server is compromised?</h3>
-<p>The delivery server receives encrypted messages and technical information required for delivery.</p>
-<p>Secret pads are exchanged separately. Access to the server alone does not provide the corresponding pads required to read conversations.</p>
-<p>A server may still delay or prevent delivery and observe technical connection information.</p>
+<p><strong>Entering the panic code or ten consecutive incorrect PINs automatically erases locally protected data.</strong></p>
 
-<h3>What is OTP-B?</h3>
-<p>The application generates pads using the device’s system cryptographic random number generator.</p>
-<p>Protection depends on the quality of that generator, correct software implementation and device security.</p>
-<p>The application does not claim mathematically proven perfect secrecy equivalent to a classical one-time pad with an ideally random key.</p>
 </section>
 
-<section class="card warning" id="en-limits">
-<h2>8. Security limitations</h2>
-<ul>
-<li>Malware with full device access may obtain messages and secret pads.</li>
-<li>Recording the secret QR stream may compromise conversations.</li>
-<li>A recipient may copy or photograph readable messages.</li>
-<li>Servers and network operators may observe IP addresses, timing and transfer sizes.</li>
-<li>Message confidentiality does not provide complete anonymity.</li>
-<li>Physical destruction of every previously written copy on flash storage cannot be guaranteed.</li>
-</ul>
-<p>If you suspect that a secret pad has been copied, stop using it and perform a fresh exchange in a private location.</p>
-<p>Replacing a pad cannot eliminate the risk of exposure of previously intercepted messages.</p>
+<section class="card">
+
+<h2>Encryption Principles</h2>
+
+<p>The One-Time Pad is a cryptographic method with mathematically proven security when its required conditions are satisfied.</p>
+
+<p>For a classical One-Time Pad using a truly random secret key of sufficient length exactly once, no cryptanalytic method can determine the original plaintext from the ciphertext alone.</p>
+
+<p>OTP Messenger generates pads using Apple’s built-in cryptographic random number generator through the SecRandomCopyBytes system interface (OTP-B).</p>
+
+<p>The application verifies message authenticity and integrity before decryption. Modified and replayed messages are rejected.</p>
+
+<p>Practical security depends on the quality of the random number generator, device security and pad confidentiality.</p>
+
 </section>
 
-<section class="card" id="en-faq">
-<h2>9. Frequently asked questions</h2>
+<section class="card center">
 
-<h3>Do I need a phone number?</h3>
-<p>No registration or phone number is required.</p>
+<h2>Support</h2>
 
-<h3>Can I use the application without internet access?</h3>
-<p>Yes. Pad generation, encryption and QR transfers between nearby devices can operate offline.</p>
+<a class="contact" href="mailto:tunnelletter@gmail.com">
+Contact the Developer
+</a>
 
-<h3>Do we need to meet before every message?</h3>
-<p>No. After exchanging pads, you can communicate remotely until the relevant pad is exhausted.</p>
+<p class="secondary">tunnelletter@gmail.com</p>
 
-<h3>Can I recover a forgotten PIN?</h3>
-<p>No. The developer cannot recover your PIN or protected vault.</p>
-
-<h3>What happens if I lose my phone?</h3>
-<p>Notify your contacts, stop using the affected pads and perform a new personal exchange on your replacement device.</p>
-
-<h3>What if the server is unavailable?</h3>
-<p>Test the connection in Settings or use the fallback delivery channel.</p>
-
-<h3>Why does a message fail to open?</h3>
-<p>Check whether the link is complete, the matching incoming pad is available and the message has not already been processed.</p>
-
-<h3>Does deleting a conversation erase it from another device?</h3>
-<p>No. Local deletion does not remove another participant’s copies.</p>
-
-<h3>Can I use my own server?</h3>
-<p>Yes. Settings supports compatible custom delivery servers.</p>
-</section>
-
-<section class="card center" id="en-contact">
-<h2>Contact support</h2>
-<p>Please include your device model, iOS version, application version and the steps that led to the issue.</p>
-<p class="danger">Never send PINs, panic codes, secret pads, QR codes or message links.</p>
-<a class="contact" href="mailto:tunnelletter@gmail.com">Email support</a>
-<p>tunnelletter@gmail.com</p>
 </section>
 
 <footer>
-<a href="privacy-policy-11.html?lang=en">Privacy Policy</a>
+<a href="privacy-policy.html?lang=en">
+Privacy Policy
+</a>
 <p>© 2026 OTP Messenger</p>
 </footer>
 
 </main>
+
 </div>
 
 <script>
 function setLang(lang){
 if(lang!=="ru"&&lang!=="en")lang="en";
+
 document.documentElement.lang=lang;
+
 document.getElementById("ru").hidden=lang!=="ru";
 document.getElementById("en").hidden=lang!=="en";
-document.getElementById("btn-ru").classList.toggle("active",lang==="ru");
-document.getElementById("btn-en").classList.toggle("active",lang==="en");
+
+document.getElementById("btn-ru")
+.classList.toggle("active",lang==="ru");
+
+document.getElementById("btn-en")
+.classList.toggle("active",lang==="en");
+
 document.title=lang==="ru"
 ?"OTP Messenger — Поддержка"
 :"OTP Messenger — Support";
 }
+
 const selected=new URLSearchParams(location.search).get("lang");
+
 setLang(selected||(navigator.language.startsWith("ru")?"ru":"en"));
 </script>
+
 </body>
 </html>
