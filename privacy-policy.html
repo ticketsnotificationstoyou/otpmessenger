@@ -329,17 +329,24 @@ h2{font-size:21px}
 
 <section class="card">
 <h2>10. Собственный сервер</h2>
-
-<p>OTP Messenger позволяет отключить стандартный сервер доставки или настроить собственный совместимый сервер.</p>
-
+<p>Сервер доставки принимает зашифрованное сообщение и передаёт его собеседнику. По умолчанию OTP Messenger использует встроенный сервер. Если он вас устраивает, ничего настраивать не нужно. В настройках приложения можно отключить доставку через сервер или выбрать другой сервер.</p>
+<h3>Кто устанавливает сервер?</h3>
+<p>Для двух собеседников достаточно одного сервера. Например, если ваш собеседник уже настроил сервер, попросите его прислать вам строку подключения. Скачивать архив и устанавливать что-либо на iPhone вам не нужно.</p>
+<p>Если вы хотите управлять доставкой самостоятельно, вам понадобится компьютер или арендованный виртуальный сервер с Ubuntu или Debian, доступный через интернет, и доменное имя. Скачайте архив на компьютер, распакуйте его и откройте инструкцию <code>README.md</code>. Она описывает, как настроить домен и запустить установщик <code>Server/install.sh</code> на сервере.</p>
 <p><a href="https://github.com/ticketsnotificationstoyou/otpmessenger/raw/refs/heads/main/OTP-Relay.zip" download>Скачать сервер доставки и инструкцию по установке (ZIP)</a></p>
-<p>Вы можете установить сервер доставки OTP Messenger на своём сервере с Ubuntu или Debian либо получить строку подключения у администратора совместимого сервера. При самостоятельной установке строку подключения выводит установщик <code>Server/install.sh</code>.</p>
-<p>На обоих iPhone откройте «Настройки» → «Сервер доставки» → «Свой сервер». Вставьте полную строку подключения, включая часть <code>#spki=…</code>, и нажмите «Сохранить». Для обмена сообщениями через этот сервер оба собеседника должны указать один и тот же сервер.</p>
-<p>При подключении к собственному серверу технические данные доставки обрабатываются его оператором.</p>
-
-<p>Пользователь самостоятельно выбирает оператора и должен ознакомиться с его правилами обработки информации, ведения журналов и сроками хранения данных.</p>
-
-<p>Отключение сервера не приводит к автоматическому уничтожению данных, которые уже были переданы на него.</p>
+<h3>Что такое строка подключения?</h3>
+<p>В конце установки в окне терминала появится готовая строка для приложения. Она начинается с <code>https://</code>. Сначала идёт адрес сервера, затем <code>#spki=</code> и длинная последовательность букв и цифр. По этим данным приложение проверяет, что подключается к нужному серверу.</p>
+<p>Если вы установили сервер, скопируйте эту строку целиком и передайте её собеседнику по каналу, которому вы доверяете. Придумывать или вводить проверочные данные вручную не нужно.</p>
+<h3>Как подключить оба iPhone?</h3>
+<ol>
+<li>На каждом iPhone скопируйте одну и ту же строку от <code>https://</code> до последнего символа. Если вам прислали только адрес без <code>#spki=</code>, попросите прислать всю строку из установщика.</li>
+<li>В OTP Messenger откройте «Настройки» → «Сервер доставки» → «Свой сервер».</li>
+<li>Вставьте скопированную строку в поле и нажмите «Сохранить».</li>
+<li>Когда оба собеседника сохранят настройки, отправьте друг другу по пробному сообщению.</li>
+</ol>
+<h3>Какие данные видит оператор?</h3>
+<p>Оператор выбранного сервера может видеть IP-адреса, время передачи и размер зашифрованных сообщений. Секретные блокноты на сервер не передаются. Перед подключением выясните, какие данные оператор записывает в журналы и как долго их хранит.</p>
+<p>Отключение сервера в приложении не удаляет автоматически данные, которые уже поступили на этот сервер.</p>
 </section>
 
 <section class="card">
@@ -569,13 +576,24 @@ h2{font-size:21px}
 
 <section class="card">
 <h2>10. Custom servers</h2>
-<p>OTP Messenger allows users to disconnect the standard delivery server or configure a compatible custom server.</p>
+<p>A delivery server receives encrypted messages and forwards them to your contact. OTP Messenger uses its built-in server by default. If you are happy with it, no setup is needed. You can turn off server delivery or choose another server in the app settings.</p>
+<h3>Who sets up the server?</h3>
+<p>Both participants share one server. If your contact has already set one up, ask them to send you the connection string. You do not need to download the archive or install anything on your iPhone.</p>
+<p>To run your own delivery service, you need an internet-accessible computer or rented virtual server running Ubuntu or Debian and a domain name. Download the archive to your computer, extract it and open <code>README.md</code>. The instructions are in Russian and explain how to configure the domain and run <code>Server/install.sh</code> on the server.</p>
 <p><a href="https://github.com/ticketsnotificationstoyou/otpmessenger/raw/refs/heads/main/OTP-Relay.zip" download>Download the delivery server and installation instructions (ZIP)</a></p>
-<p>You can install the OTP Messenger delivery service on your own Ubuntu or Debian server or obtain a connection string from the administrator of a compatible server. If you host the service yourself, the <code>Server/install.sh</code> installer displays the connection string.</p>
-<p>On both iPhones, open Settings → Delivery server → Custom server. Paste the entire connection string, including the <code>#spki=…</code> part, and tap Save. Both participants must use the same server to exchange messages through it.</p>
-<p>When a custom server is used, its operator processes technical delivery information.</p>
-<p>Users select their server operator and should review its data processing, logging and retention policies.</p>
-<p>Disconnecting a server does not automatically erase information previously transmitted to it.</p>
+<h3>What is a connection string?</h3>
+<p>When installation finishes, the terminal displays a line for the app. It starts with <code>https://</code> and contains the server address followed by <code>#spki=</code> and a long sequence of letters and numbers. The app uses this information to verify that it is connecting to the intended server.</p>
+<p>If you set up the server, copy the entire line and share it with your contact through a trusted channel. You do not need to create or type the verification data yourself.</p>
+<h3>How do we connect both iPhones?</h3>
+<ol>
+<li>On each iPhone, copy the same line from <code>https://</code> through the very last character. If you received only an address without <code>#spki=</code>, ask for the complete line from the installer.</li>
+<li>In OTP Messenger, open Settings → Delivery server → Custom server.</li>
+<li>Paste the copied line into the field and tap Save.</li>
+<li>Once both of you have saved the settings, send each other a test message.</li>
+</ol>
+<h3>What can the operator see?</h3>
+<p>The operator of your chosen server can see IP addresses, transmission times and encrypted message sizes. Secret pads are never sent to the server. Before connecting, check what the operator logs and how long those records are kept.</p>
+<p>Disconnecting the server in the app does not automatically delete data the server has already received.</p>
 </section>
 
 <section class="card">
