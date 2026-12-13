@@ -81,8 +81,13 @@ margin:0 0 14px;
 letter-spacing:-.4px;
 }
 
-p{margin:8px 0 14px}
-p:last-child{margin-bottom:0}
+p{
+margin:8px 0 14px;
+}
+
+p:last-child{
+margin-bottom:0;
+}
 
 .card{
 background:var(--card);
@@ -125,7 +130,9 @@ padding:15px 0;
 border-bottom:1px solid var(--line);
 }
 
-.step:last-of-type{border:none}
+.step:last-of-type{
+border:none;
+}
 
 .number{
 display:flex;
@@ -151,7 +158,9 @@ padding:12px 0;
 border-bottom:1px solid var(--line);
 }
 
-.row:last-child{border:none}
+.row:last-child{
+border:none;
+}
 
 .row strong{
 display:block;
@@ -173,25 +182,39 @@ color:var(--blue);
 margin-bottom:4px;
 }
 
-.warning{border-left:4px solid var(--red)}
-.warning h2{color:var(--red)}
+.warning{
+border-left:4px solid var(--red);
+}
 
-.safe{border-left:4px solid var(--green)}
-.safe h2{color:var(--green)}
+.warning h2{
+color:var(--red);
+}
+
+.safe{
+border-left:4px solid var(--green);
+}
+
+.safe h2{
+color:var(--green);
+}
 
 .secondary{
 color:var(--secondary);
 font-size:14px;
 }
 
-.center{text-align:center}
+.center{
+text-align:center;
+}
 
 a{
 color:var(--blue);
 text-decoration:none;
 }
 
-a:hover{text-decoration:underline}
+a:hover{
+text-decoration:underline;
+}
 
 .contact{
 display:inline-block;
@@ -210,7 +233,9 @@ color:var(--secondary);
 padding:15px;
 }
 
-[hidden]{display:none!important}
+[hidden]{
+display:none!important;
+}
 
 @media(max-width:500px){
 .card{padding:18px}
@@ -254,7 +279,7 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 </header>
 
-<!-- РУССКИЙ -->
+<!-- РУССКАЯ ВЕРСИЯ -->
 
 <main id="ru" lang="ru">
 
@@ -337,7 +362,10 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 <div class="time">
 <strong>3–6 минут</strong>
 Примерное время передачи блокнота объёмом 1 МБ в одну сторону.
-<p class="secondary">Полный двусторонний обмен занимает около 6–12 минут. Время зависит от устройств и условий сканирования.</p>
+
+<p class="secondary">
+Полный двусторонний обмен занимает около 6–12 минут. Время зависит от устройств и условий сканирования.
+</p>
 </div>
 
 </section>
@@ -361,7 +389,9 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 Около 14 560 коротких сообщений.
 </div>
 
-<p class="secondary">Количество сообщений указано для одного направления и зависит от длины текста.</p>
+<p class="secondary">
+Количество сообщений указано для одного направления и зависит от длины текста.
+</p>
 
 <p>Оставшийся объём отображается в чате. Для пополнения блокнота потребуется новая личная встреча.</p>
 
@@ -383,21 +413,15 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 <h2>Переписка без сервера</h2>
 
-<p>Если сервер доставки недоступен или отключён, вы можете передать зашифрованное сообщение через любой открытый канал связи, включая SMS, электронную почту и другие мессенджеры.</p>
+<p>Если сервер доставки отключён, при отправке сообщения автоматически появятся зашифрованная ссылка и QR-код, которые вы можете передать любым способом через любой открытый канал связи, включая SMS, электронную почту и другие мессенджеры.</p>
 
-<div class="row">
-<strong>Отправка</strong>
-Нажмите и удерживайте сообщение. Выберите «Отправить ссылкой (запасной канал)» и передайте полученную ссылку или QR-код собеседнику.
-</div>
+<p>Если сервер временно недоступен, нажмите и удерживайте сообщение и выберите «Отправить ссылкой».</p>
 
-<div class="row">
-<strong>Получение</strong>
-Откройте полученную ссылку или нажмите значок сканирования на главном экране и отсканируйте QR-код. Также можно выбрать изображение из медиатеки.
-</div>
+<p><strong>Расшифровка сообщения выполняется непосредственно на устройстве получателя.</strong></p>
 
-<p>Для расшифровки необходим соответствующий секретный блокнот.</p>
+<p>Для получения сообщения достаточно открыть ссылку или отсканировать QR-код в приложении.</p>
 
-<p><strong>Открыто передавать можно только зашифрованные сообщения. Секретные блокноты передаются исключительно лично.</strong></p>
+<p class="secondary">Если сообщение слишком длинное для QR-кода, передайте его в виде ссылки.</p>
 
 </section>
 
@@ -463,15 +487,24 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 <h2>Принцип шифрования</h2>
 
-<p>Одноразовый блокнот — криптографический метод с математически доказанной стойкостью при соблюдении условий его применения.</p>
+<p>Одноразовый блокнот — криптографический метод с математически доказанной абсолютной секретностью при соблюдении условий его применения.</p>
 
 <p>Для классического одноразового блокнота с полностью случайным секретным ключом достаточной длины, используемым строго один раз, не существует метода криптоанализа, позволяющего определить исходный текст только по шифротексту.</p>
 
-<p>В OTP Messenger блокноты создаются с помощью встроенного криптографического генератора случайных чисел Apple через системный механизм SecRandomCopyBytes (OTP-B).</p>
+<p>В OTP Messenger секретные блокноты создаются с помощью встроенного криптографического генератора случайных чисел Apple через системный механизм SecRandomCopyBytes (OTP-B).</p>
+
+<p>Системный генератор Apple основан на архитектуре Fortuna, рассчитан на 256-битный уровень криптографической стойкости и использует несколько источников энтропии, включая аппаратный генератор случайных чисел Secure Enclave.</p>
+
+<p><strong>По состоянию на 13 декабря 2026 года в изученных открытых источниках не обнаружено подтверждённых практических методов предсказания результатов актуального системного генератора случайных чисел iOS при его штатной работе.</strong></p>
 
 <p>Перед расшифровкой приложение проверяет подлинность и целостность сообщения. Изменённые и повторно полученные сообщения отклоняются.</p>
 
-<p>Практическая стойкость защиты зависит от качества генератора случайных чисел, безопасности устройств и сохранения секретности блокнотов.</p>
+<p class="secondary">
+<a href="https://support.apple.com/guide/security/seca0c73a75b/web"
+target="_blank" rel="noopener noreferrer">
+Apple Platform Security — Random Number Generation
+</a>
+</p>
 
 </section>
 
@@ -488,15 +521,18 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 </section>
 
 <footer>
+
 <a href="privacy-policy.html?lang=ru">
 Политика конфиденциальности
 </a>
+
 <p>© 2026 OTP Messenger</p>
+
 </footer>
 
 </main>
 
-<!-- ENGLISH -->
+<!-- ENGLISH VERSION -->
 
 <main id="en" lang="en" hidden>
 
@@ -577,9 +613,15 @@ You can now exchange messages remotely until your pads are exhausted.
 </div>
 
 <div class="time">
+
 <strong>3–6 minutes</strong>
+
 Approximate transfer time for a 1 MB pad in one direction.
-<p class="secondary">A complete two-way exchange takes approximately 6–12 minutes, depending on devices and scanning conditions.</p>
+
+<p class="secondary">
+A complete two-way exchange takes approximately 6–12 minutes, depending on devices and scanning conditions.
+</p>
+
 </div>
 
 </section>
@@ -603,7 +645,9 @@ Approximately 3,640 short messages.
 Approximately 14,560 short messages.
 </div>
 
-<p class="secondary">Estimated capacity applies to one direction and depends on message length.</p>
+<p class="secondary">
+Estimated capacity applies to one direction and depends on message length.
+</p>
 
 <p>Remaining capacity is displayed in the chat. Replacing a pad requires another in-person meeting.</p>
 
@@ -625,21 +669,15 @@ Approximately 14,560 short messages.
 
 <h2>Messaging Without a Server</h2>
 
-<p>If the delivery server is unavailable or disabled, encrypted messages can be transmitted through any open communication channel, including SMS, email and other messaging applications.</p>
+<p>If the delivery server is disabled, an encrypted link and QR code will automatically appear when you send a message. You can share them through any open communication channel, including SMS, email and other messaging applications.</p>
 
-<div class="row">
-<strong>Sending</strong>
-Press and hold your message. Select Send as link (fallback channel) and share the encrypted link or QR code with your contact.
-</div>
+<p>If the server is temporarily unavailable, press and hold the message and select Send as link.</p>
 
-<div class="row">
-<strong>Receiving</strong>
-Open the received link or tap the scanner icon on the main screen and scan the QR code. You can also select an image from your photo library.
-</div>
+<p><strong>Message decryption takes place directly on the recipient’s device.</strong></p>
 
-<p>The corresponding secret pad is required to decrypt the message.</p>
+<p>To receive a message, simply open the link or scan the QR code in the application.</p>
 
-<p><strong>Only encrypted messages may be shared openly. Secret pads must be exchanged exclusively in person.</strong></p>
+<p class="secondary">If a message is too long for a QR code, share it as a link.</p>
 
 </section>
 
@@ -705,15 +743,24 @@ Permanently remove locally protected data.
 
 <h2>Encryption Principles</h2>
 
-<p>The One-Time Pad is a cryptographic method with mathematically proven security when its required conditions are satisfied.</p>
+<p>The One-Time Pad is a cryptographic method with mathematically proven perfect secrecy when its required conditions are satisfied.</p>
 
 <p>For a classical One-Time Pad using a truly random secret key of sufficient length exactly once, no cryptanalytic method can determine the original plaintext from the ciphertext alone.</p>
 
-<p>OTP Messenger generates pads using Apple’s built-in cryptographic random number generator through the SecRandomCopyBytes system interface (OTP-B).</p>
+<p>OTP Messenger generates secret pads using Apple’s built-in cryptographic random number generator through the SecRandomCopyBytes system interface (OTP-B).</p>
+
+<p>Apple’s system random number generator is based on a Fortuna-derived architecture targeting a 256-bit security level. It uses multiple entropy sources, including the Secure Enclave hardware random number generator.</p>
+
+<p><strong>As of December 13, 2026, no confirmed practical method of predicting the output of the current iOS system random number generator under normal operating conditions has been identified in the public sources reviewed.</strong></p>
 
 <p>The application verifies message authenticity and integrity before decryption. Modified and replayed messages are rejected.</p>
 
-<p>Practical security depends on the quality of the random number generator, device security and pad confidentiality.</p>
+<p class="secondary">
+<a href="https://support.apple.com/guide/security/seca0c73a75b/web"
+target="_blank" rel="noopener noreferrer">
+Apple Platform Security — Random Number Generation
+</a>
+</p>
 
 </section>
 
@@ -730,10 +777,13 @@ Contact the Developer
 </section>
 
 <footer>
+
 <a href="privacy-policy.html?lang=en">
 Privacy Policy
 </a>
+
 <p>© 2026 OTP Messenger</p>
+
 </footer>
 
 </main>
@@ -742,22 +792,22 @@ Privacy Policy
 
 <script>
 function setLang(lang){
-if(lang!=="ru"&&lang!=="en")lang="en";
+    if(lang!=="ru"&&lang!=="en")lang="en";
 
-document.documentElement.lang=lang;
+    document.documentElement.lang=lang;
 
-document.getElementById("ru").hidden=lang!=="ru";
-document.getElementById("en").hidden=lang!=="en";
+    document.getElementById("ru").hidden=lang!=="ru";
+    document.getElementById("en").hidden=lang!=="en";
 
-document.getElementById("btn-ru")
-.classList.toggle("active",lang==="ru");
+    document.getElementById("btn-ru")
+        .classList.toggle("active",lang==="ru");
 
-document.getElementById("btn-en")
-.classList.toggle("active",lang==="en");
+    document.getElementById("btn-en")
+        .classList.toggle("active",lang==="en");
 
-document.title=lang==="ru"
-?"OTP Messenger — Поддержка"
-:"OTP Messenger — Support";
+    document.title=lang==="ru"
+        ?"OTP Messenger — Поддержка"
+        :"OTP Messenger — Support";
 }
 
 const selected=new URLSearchParams(location.search).get("lang");
