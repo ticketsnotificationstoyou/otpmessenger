@@ -237,7 +237,6 @@ h2{font-size:21px}
 
 <p>Технические сведения о соединениях могут позволить оператору инфраструктуры устанавливать взаимосвязи между отдельными сеансами связи.</p>
 
-<p>Приложение не гарантирует анонимность сетевых подключений.</p>
 </section>
 
 <section class="card">
@@ -333,6 +332,9 @@ h2{font-size:21px}
 
 <p>OTP Messenger позволяет отключить стандартный сервер доставки или настроить собственный совместимый сервер.</p>
 
+<p><a href="https://github.com/ticketsnotificationstoyou/otpmessenger/raw/refs/heads/main/OTP-Relay.zip" download>Скачать сервер доставки и инструкцию по установке (ZIP)</a></p>
+<p>Вы можете установить сервер доставки OTP Messenger на своём сервере с Ubuntu или Debian либо получить строку подключения у администратора совместимого сервера. При самостоятельной установке строку подключения выводит установщик <code>Server/install.sh</code>.</p>
+<p>На обоих iPhone откройте «Настройки» → «Сервер доставки» → «Свой сервер». Вставьте полную строку подключения, включая часть <code>#spki=…</code>, и нажмите «Сохранить». Для обмена сообщениями через этот сервер оба собеседника должны указать один и тот же сервер.</p>
 <p>При подключении к собственному серверу технические данные доставки обрабатываются его оператором.</p>
 
 <p>Пользователь самостоятельно выбирает оператора и должен ознакомиться с его правилами обработки информации, ведения журналов и сроками хранения данных.</p>
@@ -498,7 +500,6 @@ h2{font-size:21px}
 </ul>
 
 <p>Technical connection information may allow infrastructure operators to associate individual communication sessions.</p>
-<p>The application does not guarantee network anonymity.</p>
 </section>
 
 <section class="card">
@@ -569,6 +570,9 @@ h2{font-size:21px}
 <section class="card">
 <h2>10. Custom servers</h2>
 <p>OTP Messenger allows users to disconnect the standard delivery server or configure a compatible custom server.</p>
+<p><a href="https://github.com/ticketsnotificationstoyou/otpmessenger/raw/refs/heads/main/OTP-Relay.zip" download>Download the delivery server and installation instructions (ZIP)</a></p>
+<p>You can install the OTP Messenger delivery service on your own Ubuntu or Debian server or obtain a connection string from the administrator of a compatible server. If you host the service yourself, the <code>Server/install.sh</code> installer displays the connection string.</p>
+<p>On both iPhones, open Settings → Delivery server → Custom server. Paste the entire connection string, including the <code>#spki=…</code> part, and tap Save. Both participants must use the same server to exchange messages through it.</p>
 <p>When a custom server is used, its operator processes technical delivery information.</p>
 <p>Users select their server operator and should review its data processing, logging and retention policies.</p>
 <p>Disconnecting a server does not automatically erase information previously transmitted to it.</p>
