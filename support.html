@@ -331,7 +331,7 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 <span class="number">4</span>
 <div>
 <strong>Передайте блокнот</strong>
-На первом устройстве нажмите «Показать QR-поток». На втором — «Сканировать QR-поток собеседника». Наведите камеру на экран первого устройства и дождитесь завершения передачи.
+На первом устройстве нажмите «Показать QR-поток». На втором — «Сканировать QR-поток собеседника». Наведите камеру на экран первого устройства и дождитесь завершения передачи. Если кадры читаются плохо, на первом устройстве до начала сканирования выберите скорость 512 × 12 или 320 × 8.
 </div>
 </div>
 
@@ -360,11 +360,11 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 </div>
 
 <div class="time">
-<strong>3–6 минут</strong>
+<strong>3–5 минут</strong>
 Примерное время передачи блокнота объёмом 1 МБ в одну сторону.
 
 <p class="secondary">
-Полный двусторонний обмен занимает около 6–12 минут. Время зависит от устройств и условий сканирования.
+Полный двусторонний обмен занимает около 6–10 минут. Время зависит от устройств и условий сканирования.
 </p>
 </div>
 
@@ -400,6 +400,16 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 </section>
 
+<section class="card">
+
+<h2>Несколько контактов</h2>
+
+<p>Вы можете добавить сколько угодно контактов. С каждым собеседником создаётся отдельный контакт и проводится отдельный обмен блокнотами при личной встрече.</p>
+
+<p>У каждого контакта два собственных блокнота — ваш и собеседника. Блокнот одного контакта никогда не используется для переписки с другим.</p>
+
+</section>
+
 <section class="card warning">
 
 <h2>Безопасность обмена</h2>
@@ -414,17 +424,39 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 <section class="card safe">
 
-<h2>Переписка без сервера</h2>
+<h2>Главное преимущество: переписка через любой канал</h2>
 
-<p>Если сервер доставки отключён, при отправке сообщения автоматически появятся зашифрованная ссылка и QR-код, которые вы можете передать любым способом через любой открытый канал связи, включая SMS, электронную почту и другие мессенджеры.</p>
+<p>Зашифрованное сообщение не нужно прятать. Если сервер доставки отключён, при отправке сообщения автоматически появятся зашифрованная ссылка вида <strong>otpm://…</strong> и QR-код. Их можно передать любым способом через любой открытый канал связи: SMS, электронную почту, другие мессенджеры, социальные сети, открытые чаты и форумы — или просто показать QR-код на экране.</p>
 
-<p>Если сервер временно недоступен, нажмите и удерживайте сообщение и выберите «Отправить ссылкой».</p>
+<p>Если сервер временно недоступен, нажмите и удерживайте сообщение и выберите «Отправить ссылкой (запасной канал)».</p>
 
-<p><strong>Расшифровка сообщения выполняется непосредственно на устройстве получателя.</strong></p>
+<p><strong>Без блокнота собеседника ссылка — бессмысленный набор символов. Расшифровка выполняется только на устройстве получателя.</strong> Изменённая ссылка отклоняется как подделка, повторная — как уже прочитанная.</p>
 
-<p>Для получения сообщения достаточно открыть ссылку или отсканировать QR-код в приложении.</p>
+<p>Для получения сообщения достаточно нажать «Сканировать ссылку»: QR-код можно отсканировать с экрана компьютера или другого телефона, а ссылку или картинку с QR-кодом — вставить из буфера обмена или выбрать из фотографий. Интернет на iPhone получателя для этого не нужен.</p>
 
 <p class="secondary">Если сообщение слишком длинное для QR-кода, передайте его в виде ссылки.</p>
+
+</section>
+
+<section class="card">
+
+<h2>Собственный сервер</h2>
+
+<p>По умолчанию сообщения доставляет встроенный сервер, и ничего настраивать не нужно. При желании можно развернуть свой сервер доставки на компьютере или арендованном сервере с Ubuntu или Debian и доменным именем.</p>
+
+<p><a href="https://github.com/ticketsnotificationstoyou/otpmessenger/raw/refs/heads/main/OTP-Relay.zip" download>Скачать сервер доставки и инструкцию по установке (ZIP)</a></p>
+
+<p>В архиве — инструкция <strong>README.md</strong> и установщик <strong>Server/install.sh</strong>. В конце установки появится строка подключения: вставьте её на обоих iPhone в «Настройки» → «Сервер доставки» → «Свой сервер». Подробнее — в разделе 10 <a href="privacy-policy.html?lang=ru">Политики конфиденциальности</a>.</p>
+
+<p class="secondary">Со своим сервером все данные доставки обрабатывает он, и правила их хранения устанавливает его владелец.</p>
+
+</section>
+
+<section class="card safe">
+
+<h2>Скоро: аудиосообщения</h2>
+
+<p>Сейчас OTP Messenger передаёт только текст. В следующей версии появятся аудиосообщения — с тем же шифрованием одноразовым блокнотом.</p>
 
 </section>
 
@@ -586,7 +618,7 @@ Open the newly created contact on both devices and select Exchange pads from the
 <span class="number">4</span>
 <div>
 <strong>Transfer the pad</strong>
-On the first device tap Show QR stream. On the second device tap Scan contact’s QR stream. Point the camera at the first device’s screen and wait for the transfer to finish.
+On the first device tap Show QR stream. On the second device tap Scan contact’s QR stream. Point the camera at the first device’s screen and wait for the transfer to finish. If frames are hard to read, choose speed 512 × 12 or 320 × 8 on the first device before scanning starts.
 </div>
 </div>
 
@@ -616,12 +648,12 @@ You can now exchange messages remotely until your pads are exhausted.
 
 <div class="time">
 
-<strong>3–6 minutes</strong>
+<strong>3–5 minutes</strong>
 
 Approximate transfer time for a 1 MB pad in one direction.
 
 <p class="secondary">
-A complete two-way exchange takes approximately 6–12 minutes, depending on devices and scanning conditions.
+A complete two-way exchange takes approximately 6–10 minutes, depending on devices and scanning conditions.
 </p>
 
 </div>
@@ -658,6 +690,16 @@ Estimated capacity applies to one direction and depends on message length.
 
 </section>
 
+<section class="card">
+
+<h2>Multiple Contacts</h2>
+
+<p>You can add as many contacts as you like. Each person gets a separate contact and a separate in-person pad exchange.</p>
+
+<p>Every contact has its own two pads — yours and theirs. A pad of one contact is never used to message another.</p>
+
+</section>
+
 <section class="card warning">
 
 <h2>Secure Pad Exchange</h2>
@@ -672,17 +714,39 @@ Estimated capacity applies to one direction and depends on message length.
 
 <section class="card safe">
 
-<h2>Messaging Without a Server</h2>
+<h2>Key Advantage: Messaging Through Any Channel</h2>
 
-<p>If the delivery server is disabled, an encrypted link and QR code will automatically appear when you send a message. You can share them through any open communication channel, including SMS, email and other messaging applications.</p>
+<p>An encrypted message does not need to be hidden. If the delivery server is disabled, an encrypted link like <strong>otpm://…</strong> and a QR code appear automatically when you send a message. You can share them through any open communication channel — SMS, email, other messaging apps, social networks, open chats and forums — or simply show the QR code on your screen.</p>
 
-<p>If the server is temporarily unavailable, press and hold the message and select Send as link.</p>
+<p>If the server is temporarily unavailable, press and hold the message and select Send as link (fallback channel).</p>
 
-<p><strong>Message decryption takes place directly on the recipient’s device.</strong></p>
+<p><strong>Without your contact’s pad the link is a meaningless string. Decryption takes place only on the recipient’s device.</strong> A modified link is rejected as a forgery, a repeated one as already read.</p>
 
-<p>To receive a message, simply open the link or scan the QR code in the application.</p>
+<p>To receive a message, tap Scan link: the QR code can be scanned from a computer screen or another phone, and a link or QR image can be pasted from the clipboard or picked from photos. No internet connection is needed on the recipient’s iPhone.</p>
 
 <p class="secondary">If a message is too long for a QR code, share it as a link.</p>
+
+</section>
+
+<section class="card">
+
+<h2>Your Own Server</h2>
+
+<p>By default, messages are delivered by the built-in server and no setup is needed. If you wish, you can run your own delivery server on a computer or rented server with Ubuntu or Debian and a domain name.</p>
+
+<p><a href="https://github.com/ticketsnotificationstoyou/otpmessenger/raw/refs/heads/main/OTP-Relay.zip" download>Download the delivery server and installation instructions (ZIP)</a></p>
+
+<p>The archive contains the <strong>README.md</strong> instructions and the <strong>Server/install.sh</strong> installer. When installation finishes, it prints a connection string: paste it on both iPhones in Settings → Delivery server → Custom server. See section 10 of the <a href="privacy-policy.html?lang=en">Privacy Policy</a> for details.</p>
+
+<p class="secondary">With your own server, all delivery data is handled by that server, and its owner sets the retention rules.</p>
+
+</section>
+
+<section class="card safe">
+
+<h2>Coming Soon: Voice Messages</h2>
+
+<p>OTP Messenger currently sends text only. The next version will add voice messages — with the same one-time pad encryption.</p>
 
 </section>
 
