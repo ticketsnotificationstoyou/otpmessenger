@@ -271,6 +271,7 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 </div>
 
 <h1>OTP Messenger</h1>
+<p class="secondary">iPhone · Android</p>
 
 <div class="lang">
 <button id="btn-ru" onclick="setLang('ru')">RU</button>
@@ -297,6 +298,8 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 <p>Сервер доставки не получает секретные блокноты и не располагает ключами для расшифровки переписки.</p>
 
+<p>Версии для iPhone и Android полностью совместимы: блокнотами можно обмениваться между iPhone и Android, а сообщения идут через тот же сервер доставки.</p>
+
 </section>
 
 <section class="card">
@@ -307,7 +310,7 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 <span class="number">1</span>
 <div>
 <strong>Установите приложение</strong>
-Оба собеседника устанавливают OTP Messenger и создают собственные пин-коды.
+Оба собеседника устанавливают OTP Messenger из App Store или Google Play и создают собственные пин-коды.
 </div>
 </div>
 
@@ -369,7 +372,7 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 </div>
 
 <p><strong>Дополнительный способ — «Обмен в обе стороны»</strong><br>
-Вместо шагов 4–6 можно одновременно сканировать QR-потоки фронтальными камерами. Для этого рекомендуем iPhone 15 и новее. На обоих iPhone выберите «Обмен в обе стороны» и нажмите «Старт». Держите телефоны экранами друг к другу. По изображению внизу каждого экрана проверьте, что QR-код собеседника целиком виден в кадре. После сканирования сверьте обе строки цифр на двух экранах. Подтвердите обмен на обоих iPhone только при полном совпадении обеих строк. Если камера плохо фокусируется, воспользуйтесь поочерёдным обменом из шагов 4–6.</p>
+Вместо шагов 4–6 можно одновременно сканировать QR-потоки фронтальными камерами. Для этого рекомендуем iPhone 15 и новее; на Android этот режим экспериментальный. Режим работает и между iPhone и Android. На обоих телефонах выберите «Обмен в обе стороны» и нажмите «Старт». Держите телефоны экранами друг к другу. По изображению внизу каждого экрана проверьте, что QR-код собеседника целиком виден в кадре. После сканирования сверьте обе строки цифр на двух экранах. Подтвердите обмен на обоих телефонах только при полном совпадении обеих строк. Если камера плохо фокусируется, воспользуйтесь поочерёдным обменом из шагов 4–6.</p>
 
 </section>
 
@@ -432,7 +435,7 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 <p><strong>Без блокнота собеседника ссылка — бессмысленный набор символов. Расшифровка выполняется только на устройстве получателя.</strong> Изменённая ссылка отклоняется как подделка, повторная — как уже прочитанная.</p>
 
-<p>Для получения сообщения достаточно нажать «Сканировать ссылку»: QR-код можно отсканировать с экрана компьютера или другого телефона, а ссылку или картинку с QR-кодом — вставить из буфера обмена или выбрать из фотографий. Интернет на iPhone получателя для этого не нужен.</p>
+<p>Для получения сообщения достаточно нажать «Сканировать ссылку»: QR-код можно отсканировать с экрана компьютера или другого телефона, а ссылку или картинку с QR-кодом — вставить из буфера обмена или выбрать из фотографий. Интернет на телефоне получателя для этого не нужен.</p>
 
 <p class="secondary">Если сообщение слишком длинное для QR-кода, передайте его в виде ссылки.</p>
 
@@ -446,7 +449,7 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 <p><a href="https://github.com/ticketsnotificationstoyou/otpmessenger/raw/refs/heads/main/OTP-Relay.zip" download>Скачать сервер доставки и инструкцию по установке (ZIP)</a></p>
 
-<p>В архиве — инструкция <strong>README.md</strong> и установщик <strong>Server/install.sh</strong>. В конце установки появится строка подключения: вставьте её на обоих iPhone в «Настройки» → «Сервер доставки» → «Свой сервер». Подробнее — в разделе 10 <a href="privacy-policy.html?lang=ru">Политики конфиденциальности</a>.</p>
+<p>В архиве — инструкция <strong>README.md</strong> и установщик <strong>Server/install.sh</strong>. В конце установки появится строка подключения: вставьте её на обоих телефонах в «Настройки» → «Сервер доставки» → «Свой сервер». Подробнее — в разделе 10 <a href="privacy-policy.html?lang=ru">Политики конфиденциальности</a>.</p>
 
 <p class="secondary">Со своим сервером все данные доставки обрабатывает он, и правила их хранения устанавливает его владелец.</p>
 
@@ -478,7 +481,7 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 <div class="row">
 <strong>Уведомления</strong>
-Оповещения о новых сообщениях без имени отправителя и текста переписки.
+Оповещения о новых сообщениях без имени отправителя и текста переписки. На iPhone их доставляет Apple, на Android — Google (Firebase Cloud Messaging).
 </div>
 
 <div class="row">
@@ -516,6 +519,8 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 <p><strong>Ввод паник-кода или десять последовательных неправильных попыток ввода пин-кода приводят к автоматическому уничтожению локальных защищённых данных.</strong></p>
 
+<p>На Android система не даёт делать снимки и запись экрана OTP, а резервное копирование данных приложения отключено: блокноты нельзя восстановить из копии.</p>
+
 </section>
 
 <section class="card">
@@ -526,11 +531,13 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 
 <p>Для классического одноразового блокнота с полностью случайным секретным ключом достаточной длины, используемым строго один раз, не существует метода криптоанализа, позволяющего определить исходный текст только по шифротексту.</p>
 
-<p>В OTP Messenger секретные блокноты создаются с помощью встроенного криптографического генератора случайных чисел Apple через системный механизм SecRandomCopyBytes (OTP-B).</p>
+<p>На iPhone секретные блокноты создаются с помощью встроенного криптографического генератора случайных чисел Apple через системный механизм SecRandomCopyBytes (OTP-B).</p>
 
 <p>Системный генератор Apple основан на архитектуре Fortuna, рассчитан на 256-битный уровень криптографической стойкости и использует несколько источников энтропии, включая аппаратный генератор случайных чисел Secure Enclave.</p>
 
 <p><strong>По состоянию на 13 декабря 2026 года в изученных открытых источниках не обнаружено подтверждённых практических методов предсказания результатов актуального системного генератора случайных чисел iOS при его штатной работе.</strong></p>
+
+<p>На Android блокноты создаются системным криптографическим генератором случайных чисел Android (SecureRandom, OTP-B). Он получает энтропию от генератора ядра Linux, который смешивает несколько источников случайности устройства, в том числе аппаратные, если они есть.</p>
 
 <p>Перед расшифровкой приложение проверяет подлинность и целостность сообщения. Изменённые и повторно полученные сообщения отклоняются.</p>
 
@@ -538,6 +545,11 @@ onerror="this.style.display='none';this.nextElementSibling.style.display='flex';
 <a href="https://support.apple.com/guide/security/seca0c73a75b/web"
 target="_blank" rel="noopener noreferrer">
 Apple Platform Security — Random Number Generation
+</a>
+<br>
+<a href="https://developer.android.com/reference/java/security/SecureRandom"
+target="_blank" rel="noopener noreferrer">
+Android Developers — SecureRandom
 </a>
 </p>
 
@@ -584,6 +596,8 @@ Apple Platform Security — Random Number Generation
 
 <p>The delivery server does not receive secret pads or possess the keys required to decrypt conversations.</p>
 
+<p>The iPhone and Android versions are fully compatible: pads can be exchanged between an iPhone and an Android phone, and messages travel through the same delivery server.</p>
+
 </section>
 
 <section class="card">
@@ -594,7 +608,7 @@ Apple Platform Security — Random Number Generation
 <span class="number">1</span>
 <div>
 <strong>Install the application</strong>
-Both participants install OTP Messenger and create their own PINs.
+Both participants install OTP Messenger from the App Store or Google Play and create their own PINs.
 </div>
 </div>
 
@@ -659,7 +673,7 @@ A complete two-way exchange takes approximately 6–10 minutes, depending on dev
 </div>
 
 <p><strong>Optional two-way scanning</strong><br>
-Instead of steps 4–6, you can scan both QR streams simultaneously using the front cameras. We recommend iPhone 15 or later for this mode. Select two-way exchange on both iPhones and tap Start. Hold the phones with their screens facing each other. Check the preview at the bottom of each screen to make sure the other phone’s entire QR code is in view. Once scanning is complete, compare both rows of digits on the two screens. Confirm on both iPhones only if both rows match exactly. If either camera has trouble focusing, follow steps 4–6 to exchange pads one at a time.</p>
+Instead of steps 4–6, you can scan both QR streams simultaneously using the front cameras. We recommend iPhone 15 or later for this mode; on Android it is experimental. It also works between an iPhone and an Android phone. Select two-way exchange on both phones and tap Start. Hold the phones with their screens facing each other. Check the preview at the bottom of each screen to make sure the other phone’s entire QR code is in view. Once scanning is complete, compare both rows of digits on the two screens. Confirm on both phones only if both rows match exactly. If either camera has trouble focusing, follow steps 4–6 to exchange pads one at a time.</p>
 
 </section>
 
@@ -722,7 +736,7 @@ Estimated capacity applies to one direction and depends on message length.
 
 <p><strong>Without your contact’s pad the link is a meaningless string. Decryption takes place only on the recipient’s device.</strong> A modified link is rejected as a forgery, a repeated one as already read.</p>
 
-<p>To receive a message, tap Scan link: the QR code can be scanned from a computer screen or another phone, and a link or QR image can be pasted from the clipboard or picked from photos. No internet connection is needed on the recipient’s iPhone.</p>
+<p>To receive a message, tap Scan link: the QR code can be scanned from a computer screen or another phone, and a link or QR image can be pasted from the clipboard or picked from photos. No internet connection is needed on the recipient’s phone.</p>
 
 <p class="secondary">If a message is too long for a QR code, share it as a link.</p>
 
@@ -736,7 +750,7 @@ Estimated capacity applies to one direction and depends on message length.
 
 <p><a href="https://github.com/ticketsnotificationstoyou/otpmessenger/raw/refs/heads/main/OTP-Relay.zip" download>Download the delivery server and installation instructions (ZIP)</a></p>
 
-<p>The archive contains the <strong>README.md</strong> instructions and the <strong>Server/install.sh</strong> installer. When installation finishes, it prints a connection string: paste it on both iPhones in Settings → Delivery server → Custom server. See section 10 of the <a href="privacy-policy.html?lang=en">Privacy Policy</a> for details.</p>
+<p>The archive contains the <strong>README.md</strong> instructions and the <strong>Server/install.sh</strong> installer. When installation finishes, it prints a connection string: paste it on both phones in Settings → Delivery server → Custom server. See section 10 of the <a href="privacy-policy.html?lang=en">Privacy Policy</a> for details.</p>
 
 <p class="secondary">With your own server, all delivery data is handled by that server, and its owner sets the retention rules.</p>
 
@@ -768,7 +782,7 @@ Customize backgrounds, images and opacity.
 
 <div class="row">
 <strong>Notifications</strong>
-Receive new message alerts without revealing the sender’s name or message text.
+Receive new message alerts without revealing the sender’s name or message text. On iPhone they are delivered by Apple, on Android by Google (Firebase Cloud Messaging).
 </div>
 
 <div class="row">
@@ -806,6 +820,8 @@ Permanently remove locally protected data.
 
 <p><strong>Entering the panic code or ten consecutive incorrect PINs automatically erases locally protected data.</strong></p>
 
+<p>On Android the system blocks screenshots and screen recording of OTP, and app data backup is turned off: pads cannot be restored from a backup.</p>
+
 </section>
 
 <section class="card">
@@ -816,11 +832,13 @@ Permanently remove locally protected data.
 
 <p>For a classical One-Time Pad using a truly random secret key of sufficient length exactly once, no cryptanalytic method can determine the original plaintext from the ciphertext alone.</p>
 
-<p>OTP Messenger generates secret pads using Apple’s built-in cryptographic random number generator through the SecRandomCopyBytes system interface (OTP-B).</p>
+<p>On iPhone, secret pads are generated using Apple’s built-in cryptographic random number generator through the SecRandomCopyBytes system interface (OTP-B).</p>
 
 <p>Apple’s system random number generator is based on a Fortuna-derived architecture targeting a 256-bit security level. It uses multiple entropy sources, including the Secure Enclave hardware random number generator.</p>
 
 <p><strong>As of December 13, 2026, no confirmed practical method of predicting the output of the current iOS system random number generator under normal operating conditions has been identified in the public sources reviewed.</strong></p>
+
+<p>On Android, pads are generated by the Android system cryptographic random number generator (SecureRandom, OTP-B). It draws entropy from the Linux kernel generator, which mixes several sources of randomness on the device, including hardware sources where available.</p>
 
 <p>The application verifies message authenticity and integrity before decryption. Modified and replayed messages are rejected.</p>
 
@@ -828,6 +846,11 @@ Permanently remove locally protected data.
 <a href="https://support.apple.com/guide/security/seca0c73a75b/web"
 target="_blank" rel="noopener noreferrer">
 Apple Platform Security — Random Number Generation
+</a>
+<br>
+<a href="https://developer.android.com/reference/java/security/SecureRandom"
+target="_blank" rel="noopener noreferrer">
+Android Developers — SecureRandom
 </a>
 </p>
 
